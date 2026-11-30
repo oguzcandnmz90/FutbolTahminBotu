@@ -3025,10 +3025,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:85.0 | ÜST:0.47 | KG:0.39 | Tempo:2.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3040,10 +3040,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:98.8 | ÜST:0.69 | KG:0.69 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-3",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3055,10 +3055,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:88.9 | ÜST:0.56 | KG:0.60 | Tempo:2.60",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-0",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "27/11/2026",
@@ -3070,10 +3070,10 @@
         "skor_tahmini": "2-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:71.5 | ÜST:0.69 | KG:0.65 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3085,10 +3085,10 @@
         "skor_tahmini": "1-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:28.5 | ÜST:0.41 | KG:0.55 | Tempo:2.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3100,10 +3100,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:68.4 | ÜST:0.46 | KG:0.67 | Tempo:2.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3115,10 +3115,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:20.4 | ÜST:0.73 | KG:0.53 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3130,10 +3130,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:112.6 | ÜST:0.49 | KG:0.40 | Tempo:2.70",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3145,10 +3145,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:42.5 | ÜST:0.73 | KG:0.78 | Tempo:5.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3160,10 +3160,10 @@
         "skor_tahmini": "1-1",
         "guven_etiketi": "🔴 [RİSKLİ]",
         "sinyal_ozeti": "Fark:4.9 | ÜST:0.47 | KG:0.44 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3175,10 +3175,10 @@
         "skor_tahmini": "0-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:21.2 | ÜST:0.52 | KG:0.53 | Tempo:2.70",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-3",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3190,10 +3190,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:44.0 | ÜST:0.46 | KG:0.48 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3205,10 +3205,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:14.1 | ÜST:0.60 | KG:0.50 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "27/11/2026",
@@ -3220,10 +3220,10 @@
         "skor_tahmini": "0-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:83.5 | ÜST:0.53 | KG:0.52 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3235,10 +3235,10 @@
         "skor_tahmini": "3-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:70.0 | ÜST:0.71 | KG:0.54 | Tempo:4.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3250,10 +3250,10 @@
         "skor_tahmini": "1-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:17.5 | ÜST:0.57 | KG:0.54 | Tempo:3.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3265,10 +3265,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:102.5 | ÜST:0.67 | KG:0.49 | Tempo:4.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3280,10 +3280,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:65.8 | ÜST:0.65 | KG:0.46 | Tempo:3.70",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3295,10 +3295,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:6.4 | ÜST:0.53 | KG:0.62 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "5-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3310,10 +3310,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:49.2 | ÜST:0.77 | KG:0.47 | Tempo:3.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3325,10 +3325,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:6.4 | ÜST:0.60 | KG:0.67 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3340,10 +3340,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:64.5 | ÜST:0.49 | KG:0.46 | Tempo:1.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "8-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3355,10 +3355,10 @@
         "skor_tahmini": "2-2",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:31.3 | ÜST:0.59 | KG:0.62 | Tempo:2.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-2",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "28/11/2026",
@@ -3370,10 +3370,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:71.7 | ÜST:0.55 | KG:0.61 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-1",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "28/11/2026",
@@ -3385,10 +3385,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:184.6 | ÜST:0.76 | KG:0.66 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3400,10 +3400,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:105.0 | ÜST:0.69 | KG:0.48 | Tempo:2.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3415,10 +3415,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:25.0 | ÜST:0.52 | KG:0.48 | Tempo:2.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3430,10 +3430,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:75.0 | ÜST:0.49 | KG:0.50 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3445,10 +3445,10 @@
         "skor_tahmini": "2-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:36.7 | ÜST:0.65 | KG:0.63 | Tempo:3.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-4",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3460,10 +3460,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:59.2 | ÜST:0.48 | KG:0.58 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3475,10 +3475,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:54.6 | ÜST:0.71 | KG:0.57 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3490,10 +3490,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:135.5 | ÜST:0.60 | KG:0.54 | Tempo:2.70",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3505,10 +3505,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:75.9 | ÜST:0.56 | KG:0.59 | Tempo:3.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3520,10 +3520,10 @@
         "skor_tahmini": "3-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:72.6 | ÜST:0.37 | KG:0.35 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-4",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3535,10 +3535,10 @@
         "skor_tahmini": "1-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:34.6 | ÜST:0.53 | KG:0.48 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3550,10 +3550,10 @@
         "skor_tahmini": "3-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:43.7 | ÜST:0.52 | KG:0.61 | Tempo:3.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3565,10 +3565,10 @@
         "skor_tahmini": "3-2",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:18.9 | ÜST:0.48 | KG:0.57 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3580,10 +3580,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:46.2 | ÜST:0.62 | KG:0.56 | Tempo:3.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3595,10 +3595,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:141.0 | ÜST:0.52 | KG:0.61 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3610,10 +3610,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:25.6 | ÜST:0.35 | KG:0.52 | Tempo:1.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3625,10 +3625,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:70.2 | ÜST:0.65 | KG:0.63 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-5",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3640,10 +3640,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:32.6 | ÜST:0.82 | KG:0.70 | Tempo:4.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-3",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3655,10 +3655,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:99.5 | ÜST:0.43 | KG:0.58 | Tempo:2.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3670,10 +3670,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:63.6 | ÜST:0.56 | KG:0.52 | Tempo:3.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3685,10 +3685,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:103.9 | ÜST:0.53 | KG:0.64 | Tempo:2.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-0",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "28/11/2026",
@@ -3700,10 +3700,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:105.5 | ÜST:0.63 | KG:0.52 | Tempo:3.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3715,10 +3715,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:102.1 | ÜST:0.58 | KG:0.63 | Tempo:3.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3730,10 +3730,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:52.4 | ÜST:0.51 | KG:0.43 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3745,10 +3745,10 @@
         "skor_tahmini": "2-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:6.0 | ÜST:0.93 | KG:0.79 | Tempo:4.60",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3760,10 +3760,10 @@
         "skor_tahmini": "4-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:82.7 | ÜST:0.74 | KG:0.71 | Tempo:4.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3775,10 +3775,10 @@
         "skor_tahmini": "2-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:14.5 | ÜST:0.91 | KG:0.68 | Tempo:5.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-2",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "28/11/2026",
@@ -3790,10 +3790,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:170.5 | ÜST:0.42 | KG:0.33 | Tempo:2.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3805,10 +3805,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:87.3 | ÜST:0.35 | KG:0.43 | Tempo:2.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-2",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "28/11/2026",
@@ -3820,10 +3820,10 @@
         "skor_tahmini": "3-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:81.6 | ÜST:0.48 | KG:0.55 | Tempo:2.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3835,10 +3835,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:48.2 | ÜST:0.48 | KG:0.46 | Tempo:2.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3850,10 +3850,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:8.6 | ÜST:0.72 | KG:0.55 | Tempo:4.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3865,10 +3865,10 @@
         "skor_tahmini": "1-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:77.6 | ÜST:0.58 | KG:0.56 | Tempo:3.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-7",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3880,10 +3880,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:19.5 | ÜST:0.65 | KG:0.70 | Tempo:3.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-1",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "28/11/2026",
@@ -3895,10 +3895,10 @@
         "skor_tahmini": "1-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:61.0 | ÜST:0.51 | KG:0.46 | Tempo:3.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-4",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3910,10 +3910,10 @@
         "skor_tahmini": "0-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:37.9 | ÜST:0.59 | KG:0.55 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3925,10 +3925,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:90.6 | ÜST:0.41 | KG:0.62 | Tempo:2.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3940,10 +3940,10 @@
         "skor_tahmini": "0-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:55.4 | ÜST:0.50 | KG:0.51 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-4",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3955,10 +3955,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:166.5 | ÜST:0.33 | KG:0.40 | Tempo:1.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-3",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3970,10 +3970,10 @@
         "skor_tahmini": "4-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:193.4 | ÜST:0.80 | KG:0.59 | Tempo:3.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -3985,10 +3985,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:143.0 | ÜST:0.43 | KG:0.53 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -4000,10 +4000,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:44.1 | ÜST:0.39 | KG:0.53 | Tempo:2.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -4015,10 +4015,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:26.7 | ÜST:0.42 | KG:0.48 | Tempo:2.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -4030,10 +4030,10 @@
         "skor_tahmini": "0-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:20.9 | ÜST:0.33 | KG:0.41 | Tempo:2.60",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -4045,10 +4045,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:51.0 | ÜST:0.42 | KG:0.46 | Tempo:2.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "28/11/2026",
@@ -4060,10 +4060,10 @@
         "skor_tahmini": "1-0",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:30.9 | ÜST:0.58 | KG:0.67 | Tempo:3.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "28/11/2026",
@@ -4075,10 +4075,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:108.7 | ÜST:0.55 | KG:0.52 | Tempo:3.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4090,10 +4090,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:32.5 | ÜST:0.76 | KG:0.62 | Tempo:3.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-3",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4105,10 +4105,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:13.3 | ÜST:0.61 | KG:0.50 | Tempo:3.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4120,10 +4120,10 @@
         "skor_tahmini": "0-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:107.9 | ÜST:0.71 | KG:0.61 | Tempo:3.60",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4135,10 +4135,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:66.2 | ÜST:0.35 | KG:0.42 | Tempo:2.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "29/11/2026",
@@ -4150,10 +4150,10 @@
         "skor_tahmini": "1-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:15.7 | ÜST:0.74 | KG:0.59 | Tempo:3.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4165,10 +4165,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:121.8 | ÜST:0.76 | KG:0.74 | Tempo:3.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-4",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4180,10 +4180,10 @@
         "skor_tahmini": "4-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:91.3 | ÜST:0.67 | KG:0.55 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4195,10 +4195,10 @@
         "skor_tahmini": "2-2",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:25.8 | ÜST:0.51 | KG:0.53 | Tempo:2.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4210,10 +4210,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:35.8 | ÜST:0.66 | KG:0.73 | Tempo:2.60",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4225,10 +4225,10 @@
         "skor_tahmini": "4-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:110.0 | ÜST:0.55 | KG:0.57 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4240,10 +4240,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:89.2 | ÜST:0.43 | KG:0.38 | Tempo:2.70",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4255,10 +4255,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:75.9 | ÜST:0.37 | KG:0.45 | Tempo:2.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4270,10 +4270,10 @@
         "skor_tahmini": "1-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:28.5 | ÜST:0.67 | KG:0.50 | Tempo:2.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-3",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4285,10 +4285,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:74.7 | ÜST:0.42 | KG:0.59 | Tempo:2.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "29/11/2026",
@@ -4300,10 +4300,10 @@
         "skor_tahmini": "0-1",
         "guven_etiketi": "🔴 [RİSKLİ]",
         "sinyal_ozeti": "Fark:3.7 | ÜST:0.19 | KG:0.30 | Tempo:1.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4315,10 +4315,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:149.0 | ÜST:0.57 | KG:0.51 | Tempo:2.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-2",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4330,10 +4330,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:77.5 | ÜST:0.68 | KG:0.45 | Tempo:4.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4345,10 +4345,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:126.5 | ÜST:0.60 | KG:0.56 | Tempo:3.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-2",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "29/11/2026",
@@ -4360,10 +4360,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:53.1 | ÜST:0.66 | KG:0.67 | Tempo:3.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4375,10 +4375,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:116.8 | ÜST:0.44 | KG:0.57 | Tempo:2.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-3",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4390,10 +4390,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:51.3 | ÜST:0.69 | KG:0.61 | Tempo:3.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4405,10 +4405,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:103.9 | ÜST:0.55 | KG:0.63 | Tempo:3.70",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4420,10 +4420,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:202.8 | ÜST:0.74 | KG:0.59 | Tempo:4.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4435,10 +4435,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:79.5 | ÜST:0.40 | KG:0.35 | Tempo:2.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4450,10 +4450,10 @@
         "skor_tahmini": "2-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:9.5 | ÜST:0.79 | KG:0.74 | Tempo:3.70",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-4",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4465,10 +4465,10 @@
         "skor_tahmini": "2-4",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:97.6 | ÜST:0.69 | KG:0.64 | Tempo:4.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4480,10 +4480,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:51.0 | ÜST:0.66 | KG:0.61 | Tempo:3.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "29/11/2026",
@@ -4495,10 +4495,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:35.3 | ÜST:0.57 | KG:0.60 | Tempo:3.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4510,10 +4510,10 @@
         "skor_tahmini": "2-4",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:139.9 | ÜST:0.68 | KG:0.63 | Tempo:4.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4525,10 +4525,10 @@
         "skor_tahmini": "1-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:83.9 | ÜST:0.50 | KG:0.46 | Tempo:2.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4540,10 +4540,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:60.7 | ÜST:0.62 | KG:0.58 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4555,10 +4555,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:61.4 | ÜST:0.76 | KG:0.60 | Tempo:4.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4570,10 +4570,10 @@
         "skor_tahmini": "1-0",
         "guven_etiketi": "🔴 [RİSKLİ]",
         "sinyal_ozeti": "Fark:2.8 | ÜST:0.41 | KG:0.45 | Tempo:1.80",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4585,10 +4585,10 @@
         "skor_tahmini": "0-4",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:109.6 | ÜST:0.85 | KG:0.66 | Tempo:3.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-5",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4600,10 +4600,10 @@
         "skor_tahmini": "1-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:0.4 | ÜST:0.55 | KG:0.55 | Tempo:2.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4615,10 +4615,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:132.5 | ÜST:0.62 | KG:0.65 | Tempo:3.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-4",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4630,10 +4630,10 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:203.1 | ÜST:0.47 | KG:0.73 | Tempo:2.60",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "tuttu": true,
+        "skor_tuttu": true
     },
     {
         "tarih": "29/11/2026",
@@ -4645,10 +4645,10 @@
         "skor_tahmini": "0-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:43.4 | ÜST:0.42 | KG:0.39 | Tempo:2.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4660,10 +4660,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:14.8 | ÜST:0.71 | KG:0.72 | Tempo:3.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-3",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4675,10 +4675,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:71.4 | ÜST:0.46 | KG:0.44 | Tempo:3.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4690,10 +4690,10 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:65.8 | ÜST:0.63 | KG:0.52 | Tempo:3.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4705,10 +4705,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:115.7 | ÜST:0.54 | KG:0.54 | Tempo:3.30",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-5",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "29/11/2026",
@@ -4720,6 +4720,126 @@
         "skor_tahmini": "3-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:24.2 | ÜST:0.67 | KG:0.46 | Tempo:3.20",
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-0",
+        "tuttu": true,
+        "skor_tuttu": false
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "I1",
+        "ev": "Lecce",
+        "dep": "Atalanta",
+        "tahmin": "HMS 2",
+        "skor_tahmini": "1-3",
+        "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
+        "sinyal_ozeti": "Fark:98.8 | ÜST:0.74 | KG:0.58 | Tempo:4.00",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "I1",
+        "ev": "Cagliari",
+        "dep": "Milan",
+        "tahmin": "HMS 2",
+        "skor_tahmini": "0-2",
+        "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
+        "sinyal_ozeti": "Fark:111.6 | ÜST:0.58 | KG:0.56 | Tempo:3.50",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "P1",
+        "ev": "Benfica",
+        "dep": "Famalicao",
+        "tahmin": "HMS 1",
+        "skor_tahmini": "2-0",
+        "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
+        "sinyal_ozeti": "Fark:110.3 | ÜST:0.62 | KG:0.43 | Tempo:3.20",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "P1",
+        "ev": "Casa Pia",
+        "dep": "Sp Braga",
+        "tahmin": "HMS 2",
+        "skor_tahmini": "0-2",
+        "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
+        "sinyal_ozeti": "Fark:95.5 | ÜST:0.49 | KG:0.42 | Tempo:2.20",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "SP2",
+        "ev": "Espanol",
+        "dep": "Getafe",
+        "tahmin": "ÇŞ 1X",
+        "skor_tahmini": "1-0",
+        "guven_etiketi": "🟡 [ORTA GÜVEN]",
+        "sinyal_ozeti": "Fark:26.7 | ÜST:0.37 | KG:0.40 | Tempo:2.10",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "SP2",
+        "ev": "Oviedo",
+        "dep": "Celta B",
+        "tahmin": "ÇŞ 1X",
+        "skor_tahmini": "2-1",
+        "guven_etiketi": "🟡 [ORTA GÜVEN]",
+        "sinyal_ozeti": "Fark:18.7 | ÜST:0.65 | KG:0.58 | Tempo:3.40",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "T1",
+        "ev": "Goztep",
+        "dep": "Trabzonspor",
+        "tahmin": "HMS 2",
+        "skor_tahmini": "1-3",
+        "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
+        "sinyal_ozeti": "Fark:114.2 | ÜST:0.51 | KG:0.59 | Tempo:2.60",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "30/11/2026",
+        "ay": "2026-11",
+        "lig": "T1",
+        "ev": "Besiktas",
+        "dep": "Galatasaray",
+        "tahmin": "ÇŞ X2",
+        "skor_tahmini": "1-2",
+        "guven_etiketi": "🟡 [ORTA GÜVEN]",
+        "sinyal_ozeti": "Fark:34.5 | ÜST:0.67 | KG:0.54 | Tempo:3.50",
         "sonuc_kontrol_edildi": false,
         "gercek_skor": null,
         "tuttu": null,
