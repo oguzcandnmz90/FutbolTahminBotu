@@ -4735,10 +4735,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:98.8 | ÜST:0.74 | KG:0.58 | Tempo:4.00",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "30/11/2026",
@@ -4750,10 +4750,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:111.6 | ÜST:0.58 | KG:0.56 | Tempo:3.50",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "30/11/2026",
@@ -4765,10 +4765,10 @@
         "skor_tahmini": "2-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:110.3 | ÜST:0.62 | KG:0.43 | Tempo:3.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "4-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "30/11/2026",
@@ -4780,10 +4780,10 @@
         "skor_tahmini": "0-2",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:95.5 | ÜST:0.49 | KG:0.42 | Tempo:2.20",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false
     },
     {
         "tarih": "30/11/2026",
@@ -4795,10 +4795,10 @@
         "skor_tahmini": "1-0",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:26.7 | ÜST:0.37 | KG:0.40 | Tempo:2.10",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-0",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "30/11/2026",
@@ -4810,10 +4810,10 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:18.7 | ÜST:0.65 | KG:0.58 | Tempo:3.40",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "2-2",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "30/11/2026",
@@ -4825,10 +4825,10 @@
         "skor_tahmini": "1-3",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:114.2 | ÜST:0.51 | KG:0.59 | Tempo:2.60",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "0-1",
+        "tuttu": true,
+        "skor_tuttu": false
     },
     {
         "tarih": "30/11/2026",
@@ -4840,6 +4840,36 @@
         "skor_tahmini": "1-2",
         "guven_etiketi": "🟡 [ORTA GÜVEN]",
         "sinyal_ozeti": "Fark:34.5 | ÜST:0.67 | KG:0.54 | Tempo:3.50",
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": true,
+        "skor_tuttu": false
+    },
+    {
+        "tarih": "01/12/2026",
+        "ay": "2026-12",
+        "lig": "E1",
+        "ev": "Coventry",
+        "dep": "Ipswich",
+        "tahmin": "MS 1",
+        "skor_tahmini": "2-1",
+        "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
+        "sinyal_ozeti": "Fark:44.6 | ÜST:0.75 | KG:0.57 | Tempo:3.20",
+        "sonuc_kontrol_edildi": false,
+        "gercek_skor": null,
+        "tuttu": null,
+        "skor_tuttu": null
+    },
+    {
+        "tarih": "01/12/2026",
+        "ay": "2026-12",
+        "lig": "E1",
+        "ev": "Oxford",
+        "dep": "Sheffield Weds",
+        "tahmin": "MS 1",
+        "skor_tahmini": "2-0",
+        "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
+        "sinyal_ozeti": "Fark:56.4 | ÜST:0.48 | KG:0.54 | Tempo:2.20",
         "sonuc_kontrol_edildi": false,
         "gercek_skor": null,
         "tuttu": null,
