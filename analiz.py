@@ -395,12 +395,20 @@ def banko_kupon_olustur(kasa_havuzu):
     return banko_mesaj
 
 # --- SKOR MOTORLARI ---
-def akilli_skor_tahmin(ev_l, dep_l, t_str, h2h_skorlar, bu_sezon_ev, bu_sezon_dep, ev, dep):
+def akilli_skor_tahmin(ev_l, dep_l, t_str, h2h_skorlar, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=0.0):
     ev_at_ort = bu_sezon_ev[bu_sezon_ev['HomeTeam']==ev]['FTHG'].tail(5).mean()
     dep_at_ort = bu_sezon_dep[bu_sezon_dep['AwayTeam']==dep]['FTAG'].tail(5).mean()
 
     ev_at_ort = round(ev_at_ort) if not np.isnan(ev_at_ort) else round(ev_l)
     dep_at_ort = round(dep_at_ort) if not np.isnan(dep_at_ort) else round(dep_l)
+
+    abs_diff = abs(diff)
+    if abs_diff >= 35:
+        beklenen_fark = min(3.0, 1.0 + (abs_diff / 45.0))
+        if diff > 0:
+            ev_at_ort = max(ev_at_ort, round(dep_at_ort + beklenen_fark))
+        else:
+            dep_at_ort = max(dep_at_ort, round(ev_at_ort + beklenen_fark))
 
     h2h_counts = pd.Series(h2h_skorlar).value_counts().to_dict() if h2h_skorlar else {}
     skor_puanlari = {}
@@ -417,8 +425,6 @@ def akilli_skor_tahmin(ev_l, dep_l, t_str, h2h_skorlar, bu_sezon_ev, bu_sezon_de
             if "KG YOK" in t_str and (i > 0 and j > 0): continue
             if "ÇŞ 1X" in t_str and i < j: continue
             if "ÇŞ X2" in t_str and j < i: continue
-            if "HMS 1" in t_str and (i - j) < 2: continue
-            if "HMS 2" in t_str and (j - i) < 2: continue
 
             puan = 1.0
             if current_skor in h2h_counts:
@@ -427,6 +433,9 @@ def akilli_skor_tahmin(ev_l, dep_l, t_str, h2h_skorlar, bu_sezon_ev, bu_sezon_de
             gol_fark_ev = abs(i - ev_at_ort)
             gol_fark_dep = abs(j - dep_at_ort)
             puan += max(0, 12.0 - (3.0 * (gol_fark_ev + gol_fark_dep)))
+
+            if abs_diff >= 35 and ((diff > 0 and i > j) or (diff < 0 and j > i)):
+                puan *= (1.0 + min(0.5, (abs_diff - 35) / 100.0))
 
             p_poisson = poisson.pmf(i, max(0.5, ev_l)) * poisson.pmf(j, max(0.5, dep_l))
             puan += (p_poisson * 5.0)
@@ -604,10 +613,8 @@ for row in bugun_maclari:
     elif abs_diff <= 35:
         if diff > 0: t_str = "MS 1" if ev_sav < 0.80 else "ÇŞ 1X"
         else: t_str = "MS 2" if dep_sav < 0.80 else "ÇŞ X2"
-    elif abs_diff <= 85:
-        t_str = "MS 1" if diff > 0 else "MS 2"
     else:
-        t_str = "HMS 1" if diff > 0 else "HMS 2"
+        t_str = "MS 1" if diff > 0 else "MS 2"
 
     guven_etiketi = guven_seviyesi_belirle(abs_diff, final_ust_skor, final_kg_skor)
     sinyal_ozeti = f"Fark:{abs_diff:.1f} | ÜST:{final_ust_skor:.2f} | KG:{final_kg_skor:.2f} | Tempo:{mac_tempo:.2f}"
@@ -623,6 +630,15 @@ for row in bugun_maclari:
 
     ev_l = max(0.5, (ev_atak * 0.8 + lig_ort * 0.2) * (1.6 * dep_sav))
     dep_l = max(0.5, (dep_atak * 0.8 + lig_ort * 0.2) * (1.6 * ev_sav))
+
+    if abs_diff >= 35:
+        fark_carpani = 1.0 + min(0.35, (abs_diff - 35) / 150.0)
+        if diff > 0:
+            ev_l *= fark_carpani
+            dep_l /= fark_carpani
+        else:
+            dep_l *= fark_carpani
+            ev_l /= fark_carpani
 
     gol6_prob = altmis_gol_olasilik(ev_l, dep_l)
     if gol6_prob >= 0.18:
@@ -648,7 +664,7 @@ for row in bugun_maclari:
     iyms_ozet = " | ".join([f"{k}({v}x)" for k,v in pd.Series(iyms_l).value_counts().head(3).items()]) if iyms_l else "Veri Yok"
     if iyms_l: iyms_havuzu.append((pd.Series(iyms_l).value_counts().iloc[0], f"🕒 {ev}-{dep} | {pd.Series(iyms_l).value_counts().index[0]}"))
 
-    h_skor, h_prob = akilli_skor_tahmin(ev_l, dep_l, t_str, skor_l, bu_sezon_ev, bu_sezon_dep, ev, dep)
+    h_skor, h_prob = akilli_skor_tahmin(ev_l, dep_l, t_str, skor_l, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=diff)
     iy_skor = akilli_iy_skor_tahmin(h_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, iy_skor_l)
     iy2_skor = akilli_iy2_skor_tahmin(h_skor, iy_skor)
 
