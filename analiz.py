@@ -227,6 +227,9 @@ def gecmis_uclu_sonuclarini_guncelle(db):
             if k.get('gercek_skor') and k.get('skor_tahmini') and 'skor_tuttu' not in k:
                 k['skor_tuttu'] = (str(k.get('skor_tahmini')).strip() == str(k.get('gercek_skor')).strip())
                 guncellendi = True
+            if k.get('gercek_iy_skor') and k.get('iy_skor_tahmini') and 'iy_skor_tuttu' not in k:
+                k['iy_skor_tuttu'] = (str(k.get('iy_skor_tahmini')).strip() == str(k.get('gercek_iy_skor')).strip())
+                guncellendi = True
             continue
 
         if not mac_bulundu.empty:
@@ -240,6 +243,13 @@ def gecmis_uclu_sonuclarini_guncelle(db):
 
                 if k.get('skor_tahmini'):
                     k['skor_tuttu'] = (str(k.get('skor_tahmini')).strip() == gercek_skor_str)
+
+                if 'HTHG' in son_mac and 'HTAG' in son_mac and not pd.isna(son_mac['HTHG']) and not pd.isna(son_mac['HTAG']):
+                    hthg, htag = int(son_mac['HTHG']), int(son_mac['HTAG'])
+                    gercek_iy_str = f"{hthg}-{htag}"
+                    k['gercek_iy_skor'] = gercek_iy_str
+                    if k.get('iy_skor_tahmini'):
+                        k['iy_skor_tuttu'] = (str(k.get('iy_skor_tahmini')).strip() == gercek_iy_str)
 
                 tahmin = k['tahmin']
                 tuttu = False
@@ -291,6 +301,30 @@ def skor_tahmini_basari_analizi():
     oran = round((tutan_skor / len(skor_kontrollu)) * 100, 1)
     ikon = "🟢" if oran >= 20 else ("🟡" if oran >= 10 else "🔴")
     return f"{ikon} **SKOR TAHMİNİ BAŞARISI:** %{oran} ({tutan_skor}/{len(skor_kontrollu)} Birebir Skor)"
+
+def ilk_yari_skoru_basari_analizi():
+    if not os.path.exists(LOG_DOSYASI):
+        return "⏱️ **İLK YARI SKORU BAŞARISI:** Henüz kayıt yok."
+    try:
+        with open(LOG_DOSYASI, 'r', encoding='utf-8') as f:
+            kayitlar = json.load(f)
+    except:
+        return "Log dosyası okunamadı."
+
+    iy_kontrollu = [
+        x for x in kayitlar
+        if x.get('sonuc_kontrol_edildi', False) and x.get('iy_skor_tahmini') and x.get('gercek_iy_skor')
+    ]
+    if not iy_kontrollu:
+        return "⏱️ **İLK YARI SKORU BAŞARISI:** Henüz sonuçlanan İY skoru yok."
+
+    tutan_iy = sum(
+        1 for x in iy_kontrollu
+        if x.get('iy_skor_tuttu', str(x.get('iy_skor_tahmini')).strip() == str(x.get('gercek_iy_skor')).strip())
+    )
+    oran = round((tutan_iy / len(iy_kontrollu)) * 100, 1)
+    ikon = "🟢" if oran >= 25 else ("🟡" if oran >= 15 else "🔴")
+    return f"{ikon} **İLK YARI SKORU BAŞARISI:** %{oran} ({tutan_iy}/{len(iy_kontrollu)} Birebir İY)"
 
 def aylik_lig_basari_analizi():
     if not os.path.exists(LOG_DOSYASI):
@@ -678,12 +712,15 @@ for row in bugun_maclari:
         "dep": dep,
         "tahmin": t_str,
         "skor_tahmini": h_skor,
+        "iy_skor_tahmini": iy_skor,
         "guven_etiketi": guven_etiketi,
         "sinyal_ozeti": sinyal_ozeti,
         "sonuc_kontrol_edildi": False,
         "gercek_skor": None,
+        "gercek_iy_skor": None,
         "tuttu": None,
-        "skor_tuttu": None
+        "skor_tuttu": None,
+        "iy_skor_tuttu": None
     })
 
     rapor = (f"⏰ {ham_saat} | [{lig_kodu}] {ev} - {dep}\n"
@@ -715,12 +752,14 @@ ust25_havuzu.sort(key=lambda x: x[0], reverse=True)
 banko_kupon_metni = banko_kupon_olustur(kasa_havuzu)
 gecmis_basari_ozeti = gecmis_uclu_sonuclarini_guncelle(db)
 skor_basari_metni = skor_tahmini_basari_analizi()
+iy_skor_basari_metni = ilk_yari_skoru_basari_analizi()
 aylik_lig_analiz_metni = aylik_lig_basari_analizi()
 tahmin_turu_analiz_metni = tahmin_turu_basari_analizi()
 
 header = f"🏟️ {bugun} BERO TUTARLI ANALİZ\n━━━━━━━━━━━━━━━\n"
 header += f"{gecmis_basari_ozeti}\n"
-header += f"{skor_basari_metni}\n\n"
+header += f"{skor_basari_metni}\n"
+header += f"{iy_skor_basari_metni}\n\n"
 header += f"{aylik_lig_analiz_metni}\n\n"
 header += f"{tahmin_turu_analiz_metni}\n\n"
 header += f"{banko_kupon_metni}\n\n"
