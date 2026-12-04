@@ -90,6 +90,23 @@ def mac_ligini_tespit_et(row, db, ev, dep, referans_tarih=None):
 
     return "Bilinmiyor"
 
+def bir_gol_fark_var_mi(tahmin_skor, gercek_skor):
+    try:
+        t_parts = str(tahmin_skor).strip().split('-')
+        g_parts = str(gercek_skor).strip().split('-')
+        if len(t_parts) != 2 or len(g_parts) != 2:
+            return False
+        t_e, t_d = int(t_parts[0]), int(t_parts[1])
+        g_e, g_d = int(g_parts[0]), int(g_parts[1])
+        if (t_e, t_d) == (g_e, g_d):
+            return False
+        fark_e = abs(t_e - g_e)
+        fark_d = abs(t_d - g_d)
+        toplam_fark = abs((t_e + t_d) - (g_e + g_d))
+        return fark_e <= 1 and fark_d <= 1 and toplam_fark <= 1
+    except:
+        return False
+
 def guven_seviyesi_belirle(abs_diff, final_ust_skor, final_kg_skor):
     if abs_diff >= 35 or final_ust_skor >= 0.68 or final_kg_skor >= 0.68:
         return "🟢 [YÜKSEK GÜVEN]"
@@ -224,9 +241,13 @@ def gecmis_uclu_sonuclarini_guncelle(db):
                 guncellendi = True
 
         if k.get('sonuc_kontrol_edildi', False):
-            if k.get('gercek_skor') and k.get('skor_tahmini') and 'skor_tuttu' not in k:
-                k['skor_tuttu'] = (str(k.get('skor_tahmini')).strip() == str(k.get('gercek_skor')).strip())
-                guncellendi = True
+            if k.get('gercek_skor') and k.get('skor_tahmini'):
+                if 'skor_tuttu' not in k:
+                    k['skor_tuttu'] = (str(k.get('skor_tahmini')).strip() == str(k.get('gercek_skor')).strip())
+                    guncellendi = True
+                if 'bir_gol_farkli_skor' not in k:
+                    k['bir_gol_farkli_skor'] = bir_gol_fark_var_mi(k.get('skor_tahmini'), k.get('gercek_skor'))
+                    guncellendi = True
             if k.get('gercek_iy_skor') and k.get('iy_skor_tahmini') and 'iy_skor_tuttu' not in k:
                 k['iy_skor_tuttu'] = (str(k.get('iy_skor_tahmini')).strip() == str(k.get('gercek_iy_skor')).strip())
                 guncellendi = True
@@ -243,6 +264,7 @@ def gecmis_uclu_sonuclarini_guncelle(db):
 
                 if k.get('skor_tahmini'):
                     k['skor_tuttu'] = (str(k.get('skor_tahmini')).strip() == gercek_skor_str)
+                    k['bir_gol_farkli_skor'] = bir_gol_fark_var_mi(k.get('skor_tahmini'), gercek_skor_str)
 
                 if 'HTHG' in son_mac and 'HTAG' in son_mac and not pd.isna(son_mac['HTHG']) and not pd.isna(son_mac['HTAG']):
                     hthg, htag = int(son_mac['HTHG']), int(son_mac['HTAG'])
@@ -298,9 +320,17 @@ def skor_tahmini_basari_analizi():
         1 for x in skor_kontrollu
         if x.get('skor_tuttu', str(x.get('skor_tahmini')).strip() == str(x.get('gercek_skor')).strip())
     )
+    bir_gol_kacan = sum(
+        1 for x in skor_kontrollu
+        if x.get('bir_gol_farkli_skor', bir_gol_fark_var_mi(x.get('skor_tahmini'), x.get('gercek_skor')))
+    )
     oran = round((tutan_skor / len(skor_kontrollu)) * 100, 1)
+    bir_gol_oran = round((bir_gol_kacan / len(skor_kontrollu)) * 100, 1)
     ikon = "🟢" if oran >= 20 else ("🟡" if oran >= 10 else "🔴")
-    return f"{ikon} **SKOR TAHMİNİ BAŞARISI:** %{oran} ({tutan_skor}/{len(skor_kontrollu)} Birebir Skor)"
+    return (
+        f"{ikon} **SKOR TAHMİNİ BAŞARISI:** %{oran} ({tutan_skor}/{len(skor_kontrollu)} Birebir Skor)\n"
+        f"🎯 **1 GOLLE KAÇAN SKOR:** %{bir_gol_oran} ({bir_gol_kacan}/{len(skor_kontrollu)} Maç)"
+    )
 
 def ilk_yari_skoru_basari_analizi():
     if not os.path.exists(LOG_DOSYASI):
@@ -720,6 +750,7 @@ for row in bugun_maclari:
         "gercek_iy_skor": None,
         "tuttu": None,
         "skor_tuttu": None,
+        "bir_gol_farkli_skor": None,
         "iy_skor_tuttu": None
     })
 
