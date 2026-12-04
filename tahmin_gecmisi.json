@@ -10,7 +10,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -23,7 +24,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -36,7 +38,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -49,7 +52,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -62,7 +66,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -75,7 +80,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -88,7 +94,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -101,7 +108,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "5-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -114,7 +122,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -127,7 +136,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -140,7 +150,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -153,7 +164,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -166,7 +178,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -179,7 +192,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -192,7 +206,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -205,7 +220,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -218,7 +234,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -231,7 +248,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -244,7 +262,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -257,7 +276,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -270,7 +290,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -283,7 +304,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -296,7 +318,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "5-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -309,7 +332,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -322,7 +346,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -335,7 +360,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -348,7 +374,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -361,7 +388,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -374,7 +402,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -387,7 +416,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -400,7 +430,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -413,7 +444,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -426,7 +458,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -439,7 +472,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -452,7 +486,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -465,7 +500,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -478,7 +514,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -491,7 +528,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -504,7 +542,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -517,7 +556,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -530,7 +570,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -543,7 +584,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -556,7 +598,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -569,7 +612,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -582,7 +626,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -595,7 +640,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -608,7 +654,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -621,7 +668,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -634,7 +682,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -647,7 +696,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -660,7 +710,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -673,7 +724,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "07/11/2026",
@@ -686,7 +738,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "07/11/2026",
@@ -699,7 +752,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -712,7 +766,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -725,7 +780,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -738,7 +794,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -751,7 +808,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -764,7 +822,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -777,7 +836,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -790,7 +850,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -803,7 +864,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -816,7 +878,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -829,7 +892,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -842,7 +906,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -855,7 +920,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -868,7 +934,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -881,7 +948,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -894,7 +962,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -907,7 +976,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -920,7 +990,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -933,7 +1004,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -946,7 +1018,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -959,7 +1032,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -972,7 +1046,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -985,7 +1060,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -998,7 +1074,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1011,7 +1088,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "5-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1024,7 +1102,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1037,7 +1116,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-5",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1050,7 +1130,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1063,7 +1144,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1076,7 +1158,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -1089,7 +1172,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -1102,7 +1186,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1115,7 +1200,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1128,7 +1214,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -1141,7 +1228,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -1154,7 +1242,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1167,7 +1256,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -1180,7 +1270,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1193,7 +1284,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1206,7 +1298,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1219,7 +1312,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "08/11/2026",
@@ -1232,7 +1326,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1245,7 +1340,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "08/11/2026",
@@ -1258,7 +1354,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "13/11/2026",
@@ -1271,7 +1368,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "14/11/2026",
@@ -1284,7 +1382,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "14/11/2026",
@@ -1297,7 +1396,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "14/11/2026",
@@ -1310,7 +1410,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "14/11/2026",
@@ -1323,7 +1424,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "14/11/2026",
@@ -1336,7 +1438,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "15/11/2026",
@@ -1349,7 +1452,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "15/11/2026",
@@ -1362,7 +1466,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "15/11/2026",
@@ -1375,7 +1480,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "15/11/2026",
@@ -1388,7 +1494,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "16/11/2026",
@@ -1401,7 +1508,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "20/11/2026",
@@ -1414,7 +1522,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "20/11/2026",
@@ -1427,7 +1536,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "20/11/2026",
@@ -1440,7 +1550,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "20/11/2026",
@@ -1453,7 +1564,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "20/11/2026",
@@ -1466,7 +1578,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "20/11/2026",
@@ -1479,7 +1592,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "20/11/2026",
@@ -1492,7 +1606,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1505,7 +1620,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1518,7 +1634,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1531,7 +1648,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1544,7 +1662,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1557,7 +1676,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1570,7 +1690,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1583,7 +1704,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1596,7 +1718,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1609,7 +1732,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1622,7 +1746,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1635,7 +1760,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1648,7 +1774,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1661,7 +1788,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1674,7 +1802,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1687,7 +1816,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1700,7 +1830,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1713,7 +1844,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1726,7 +1858,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1739,7 +1872,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1752,7 +1886,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1765,7 +1900,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1778,7 +1914,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1791,7 +1928,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1804,7 +1942,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1817,7 +1956,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1830,7 +1970,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1843,7 +1984,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1856,7 +1998,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1869,7 +2012,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1882,7 +2026,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1895,7 +2040,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1908,7 +2054,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -1921,7 +2068,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1934,7 +2082,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1947,7 +2096,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1960,7 +2110,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1973,7 +2124,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1986,7 +2138,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -1999,7 +2152,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -2012,7 +2166,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2025,7 +2180,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -2038,7 +2194,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -2051,7 +2208,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2064,7 +2222,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2077,7 +2236,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -2090,7 +2250,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2103,7 +2264,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2116,7 +2278,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -2129,7 +2292,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2142,7 +2306,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2155,7 +2320,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-8",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2168,7 +2334,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2181,7 +2348,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2194,7 +2362,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -2207,7 +2376,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2220,7 +2390,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2233,7 +2404,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2246,7 +2418,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2259,7 +2432,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2272,7 +2446,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "21/11/2026",
@@ -2285,7 +2460,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "21/11/2026",
@@ -2298,7 +2474,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2311,7 +2488,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2324,7 +2502,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2337,7 +2516,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2350,7 +2530,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2363,7 +2544,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2376,7 +2558,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2389,7 +2572,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2402,7 +2586,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2415,7 +2600,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2428,7 +2614,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2441,7 +2628,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2454,7 +2642,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2467,7 +2656,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2480,7 +2670,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2493,7 +2684,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2506,7 +2698,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2519,7 +2712,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2532,7 +2726,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2545,7 +2740,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "5-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2558,7 +2754,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2571,7 +2768,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2584,7 +2782,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2597,7 +2796,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2610,7 +2810,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2623,7 +2824,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2636,7 +2838,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2649,7 +2852,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2662,7 +2866,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2675,7 +2880,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2688,7 +2894,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2701,7 +2908,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2714,7 +2922,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2727,7 +2936,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2740,7 +2950,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2753,7 +2964,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "22/11/2026",
@@ -2766,7 +2978,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "22/11/2026",
@@ -2779,7 +2992,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "23/11/2026",
@@ -2792,7 +3006,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "23/11/2026",
@@ -2805,7 +3020,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "23/11/2026",
@@ -2818,7 +3034,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "23/11/2026",
@@ -2831,7 +3048,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "24/11/2026",
@@ -2844,7 +3062,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "24/11/2026",
@@ -2857,7 +3076,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "24/11/2026",
@@ -2870,7 +3090,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "24/11/2026",
@@ -2883,7 +3104,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "24/11/2026",
@@ -2896,7 +3118,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "24/11/2026",
@@ -2909,7 +3132,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "24/11/2026",
@@ -2922,7 +3146,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "24/11/2026",
@@ -2935,7 +3160,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "24/11/2026",
@@ -2948,7 +3174,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "24/11/2026",
@@ -2961,7 +3188,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "25/11/2026",
@@ -2974,7 +3202,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "25/11/2026",
@@ -2987,7 +3216,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "25/11/2026",
@@ -3000,7 +3230,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "25/11/2026",
@@ -3013,7 +3244,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "27/11/2026",
@@ -3028,7 +3260,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3043,7 +3276,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3058,7 +3292,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3073,7 +3308,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3088,7 +3324,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3103,7 +3340,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "27/11/2026",
@@ -3118,7 +3356,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3133,7 +3372,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3148,7 +3388,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "27/11/2026",
@@ -3163,7 +3404,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "27/11/2026",
@@ -3178,7 +3420,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3193,7 +3436,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "27/11/2026",
@@ -3208,7 +3452,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "27/11/2026",
@@ -3223,7 +3468,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3238,7 +3484,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3253,7 +3500,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3268,7 +3516,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3283,7 +3532,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3298,7 +3548,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "5-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3313,7 +3564,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3328,7 +3580,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3343,7 +3596,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "8-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3358,7 +3612,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3373,7 +3628,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3388,7 +3644,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3403,7 +3660,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3418,7 +3676,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3433,7 +3692,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3448,7 +3708,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3463,7 +3724,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3478,7 +3740,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3493,7 +3756,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3508,7 +3772,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3523,7 +3788,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3538,7 +3804,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3553,7 +3820,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3568,7 +3836,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3583,7 +3852,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3598,7 +3868,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3613,7 +3884,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3628,7 +3900,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3643,7 +3916,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3658,7 +3932,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3673,7 +3948,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3688,7 +3964,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3703,7 +3980,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3718,7 +3996,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3733,7 +4012,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3748,7 +4028,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3763,7 +4044,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3778,7 +4060,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3793,7 +4076,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3808,7 +4092,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3823,7 +4108,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3838,7 +4124,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3853,7 +4140,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "28/11/2026",
@@ -3868,7 +4156,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-7",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3883,7 +4172,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3898,7 +4188,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3913,7 +4204,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3928,7 +4220,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3943,7 +4236,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3958,7 +4252,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3973,7 +4268,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -3988,7 +4284,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -4003,7 +4300,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -4018,7 +4316,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -4033,7 +4332,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -4048,7 +4348,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -4063,7 +4364,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "28/11/2026",
@@ -4078,7 +4380,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4093,7 +4396,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4108,7 +4412,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4123,7 +4428,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4138,7 +4444,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4153,7 +4460,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4168,7 +4476,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4183,7 +4492,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4198,7 +4508,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4213,7 +4524,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4228,7 +4540,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4243,7 +4556,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4258,7 +4572,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4273,7 +4588,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4288,7 +4604,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4303,7 +4620,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4318,7 +4636,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4333,7 +4652,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4348,7 +4668,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4363,7 +4684,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4378,7 +4700,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4393,7 +4716,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4408,7 +4732,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4423,7 +4748,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4438,7 +4764,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4453,7 +4780,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4468,7 +4796,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4483,7 +4812,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4498,7 +4828,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4513,7 +4844,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4528,7 +4860,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4543,7 +4876,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4558,7 +4892,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4573,7 +4908,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4588,7 +4924,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4603,7 +4940,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4618,7 +4956,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4633,7 +4972,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4648,7 +4988,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "29/11/2026",
@@ -4663,7 +5004,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4678,7 +5020,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4693,7 +5036,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4708,7 +5052,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-5",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "29/11/2026",
@@ -4723,7 +5068,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "30/11/2026",
@@ -4738,7 +5084,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "30/11/2026",
@@ -4753,7 +5100,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "30/11/2026",
@@ -4768,7 +5116,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "30/11/2026",
@@ -4783,7 +5132,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "30/11/2026",
@@ -4798,7 +5148,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "30/11/2026",
@@ -4813,7 +5164,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "30/11/2026",
@@ -4828,7 +5180,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "30/11/2026",
@@ -4843,7 +5196,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "01/12/2026",
@@ -4858,7 +5212,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "01/12/2026",
@@ -4888,7 +5243,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -4903,7 +5259,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "02/12/2026",
@@ -4918,7 +5275,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "02/12/2026",
@@ -4933,7 +5291,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "02/12/2026",
@@ -4948,7 +5307,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "02/12/2026",
@@ -4963,7 +5323,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-0",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -4978,7 +5339,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": true,
-        "skor_tuttu": true
+        "skor_tuttu": true,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -4993,7 +5355,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -5008,7 +5371,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-3",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "02/12/2026",
@@ -5023,7 +5387,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-1",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -5038,7 +5403,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "4-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -5053,7 +5419,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-2",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "02/12/2026",
@@ -5068,7 +5435,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "3-0",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true
     },
     {
         "tarih": "02/12/2026",
@@ -5083,7 +5451,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "1-4",
         "tuttu": false,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -5098,7 +5467,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "0-4",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "02/12/2026",
@@ -5113,7 +5483,8 @@
         "sonuc_kontrol_edildi": true,
         "gercek_skor": "2-1",
         "tuttu": true,
-        "skor_tuttu": false
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": false
     },
     {
         "tarih": "03/12/2026",
@@ -5125,9 +5496,11 @@
         "skor_tahmini": "2-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:78.4 | ÜST:0.32 | KG:0.51 | Tempo:1.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "1-1",
+        "tuttu": false,
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true,
+        "gercek_iy_skor": "0-1"
     }
 ]
