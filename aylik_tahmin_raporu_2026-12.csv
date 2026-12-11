@@ -485,19 +485,30 @@
 07/12/2026;2026-12;SP2;Burgos;Cadiz;MS 1;4-1;True;4-3;True;False;False;🟢 [YÜKSEK GÜVEN];Fark:67.5 | ÜST:0.58 | KG:0.76 | Tempo:2.80;1-2;1-1;False
 07/12/2026;2026-12;SP2;Cordoba;Las Palmas;MS 1;4-2;True;4-1;True;False;True;🟢 [YÜKSEK GÜVEN];Fark:41.2 | ÜST:0.75 | KG:0.68 | Tempo:3.50;0-0;0-1;False
 07/12/2026;2026-12;T1;Kasimpasa;Goztep;MS 2;1-2;True;1-1;False;False;True;🟡 [ORTA GÜVEN];Fark:20.8 | ÜST:0.56 | KG:0.59 | Tempo:2.50;0-0;1-0;False
-08/12/2026;2026-12;E1;Blackburn;Norwich;MS 1;2-1;False;;;;;🟡 [ORTA GÜVEN];Fark:26.2 | ÜST:0.53 | KG:0.67 | Tempo:2.70;;0-1;
-08/12/2026;2026-12;E1;Millwall;Sheffield United;ÇŞ X2;1-1;False;;;;;🟡 [ORTA GÜVEN];Fark:27.4 | ÜST:0.47 | KG:0.56 | Tempo:2.40;;1-1;
-08/12/2026;2026-12;E1;QPR;Wolves;2.5 ÜST;2-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:8.3 | ÜST:0.62 | KG:0.78 | Tempo:2.20;;1-1;
-08/12/2026;2026-12;E1;Swansea;Bolton;MS 1;2-1;False;;;;;🟡 [ORTA GÜVEN];Fark:31.0 | ÜST:0.51 | KG:0.37 | Tempo:3.90;;1-0;
-08/12/2026;2026-12;E1;West Brom;Cardiff;MS 1;4-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:125.0 | ÜST:0.57 | KG:0.57 | Tempo:3.80;;1-0;
-08/12/2026;2026-12;E1;Wrexham;Charlton;MS 1;4-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:70.2 | ÜST:0.25 | KG:0.33 | Tempo:2.20;;1-0;
-08/12/2026;2026-12;E1;Birmingham;Watford;MS 1;3-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:58.4 | ÜST:0.52 | KG:0.40 | Tempo:2.30;;0-1;
-08/12/2026;2026-12;E1;West Ham;Middlesbrough;MS 1;4-2;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:39.9 | ÜST:0.41 | KG:0.75 | Tempo:1.80;;2-1;
-09/12/2026;2026-12;E1;Derby;Bristol City;MS 1;3-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:47.0 | ÜST:0.47 | KG:0.52 | Tempo:2.70;;1-0;
-09/12/2026;2026-12;E1;Lincoln;Stoke;MS 2;1-4;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:69.1 | ÜST:0.52 | KG:0.52 | Tempo:2.20;;0-1;
-09/12/2026;2026-12;E1;Preston;Portsmouth;ÇŞ 1X;1-1;False;;;;;🟡 [ORTA GÜVEN];Fark:28.5 | ÜST:0.40 | KG:0.55 | Tempo:2.00;;0-0;
-09/12/2026;2026-12;E1;Southampton;Burnley;MS 1;5-2;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:80.4 | ÜST:0.41 | KG:0.64 | Tempo:3.00;;1-1;
-09/12/2026;2026-12;SP2;Andorra;Mallorca;MS 2;1-3;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:58.8 | ÜST:0.51 | KG:0.48 | Tempo:2.70;;0-1;
-09/12/2026;2026-12;SP2;Castellon;Eibar;MS 1;4-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:116.2 | ÜST:0.27 | KG:0.32 | Tempo:1.70;;1-0;
-09/12/2026;2026-12;SP1;Granada;Tenerife;MS 1;4-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:160.9 | ÜST:0.45 | KG:0.57 | Tempo:2.10;;1-0;
+08/12/2026;2026-12;E1;Blackburn;Norwich;MS 1;2-1;True;2-2;False;False;True;🟡 [ORTA GÜVEN];Fark:26.2 | ÜST:0.53 | KG:0.67 | Tempo:2.70;0-1;0-1;True
+08/12/2026;2026-12;E1;Millwall;Sheffield United;ÇŞ X2;1-1;True;2-2;True;False;False;🟡 [ORTA GÜVEN];Fark:27.4 | ÜST:0.47 | KG:0.56 | Tempo:2.40;1-0;1-1;False
+08/12/2026;2026-12;E1;QPR;Wolves;2.5 ÜST;2-1;True;0-1;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:8.3 | ÜST:0.62 | KG:0.78 | Tempo:2.20;0-0;1-1;False
+08/12/2026;2026-12;E1;Swansea;Bolton;MS 1;2-1;True;1-2;False;False;True;🟡 [ORTA GÜVEN];Fark:31.0 | ÜST:0.51 | KG:0.37 | Tempo:3.90;0-1;1-0;False
+08/12/2026;2026-12;E1;West Brom;Cardiff;MS 1;4-1;True;1-1;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:125.0 | ÜST:0.57 | KG:0.57 | Tempo:3.80;1-0;1-0;True
+08/12/2026;2026-12;E1;Wrexham;Charlton;MS 1;4-1;True;2-0;True;False;False;🟢 [YÜKSEK GÜVEN];Fark:70.2 | ÜST:0.25 | KG:0.33 | Tempo:2.20;0-0;1-0;False
+08/12/2026;2026-12;E1;Birmingham;Watford;MS 1;3-1;True;3-3;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:58.4 | ÜST:0.52 | KG:0.40 | Tempo:2.30;2-0;0-1;False
+08/12/2026;2026-12;E1;West Ham;Middlesbrough;MS 1;4-2;True;0-2;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:39.9 | ÜST:0.41 | KG:0.75 | Tempo:1.80;0-1;2-1;False
+09/12/2026;2026-12;E1;Derby;Bristol City;MS 1;3-1;True;3-0;True;False;True;🟢 [YÜKSEK GÜVEN];Fark:47.0 | ÜST:0.47 | KG:0.52 | Tempo:2.70;1-0;1-0;True
+09/12/2026;2026-12;E1;Lincoln;Stoke;MS 2;1-4;True;2-0;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:69.1 | ÜST:0.52 | KG:0.52 | Tempo:2.20;2-0;0-1;False
+09/12/2026;2026-12;E1;Preston;Portsmouth;ÇŞ 1X;1-1;True;0-1;False;False;True;🟡 [ORTA GÜVEN];Fark:28.5 | ÜST:0.40 | KG:0.55 | Tempo:2.00;0-0;0-0;True
+09/12/2026;2026-12;E1;Southampton;Burnley;MS 1;5-2;True;1-1;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:80.4 | ÜST:0.41 | KG:0.64 | Tempo:3.00;0-0;1-1;False
+09/12/2026;2026-12;SP2;Andorra;Mallorca;MS 2;1-3;True;1-0;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:58.8 | ÜST:0.51 | KG:0.48 | Tempo:2.70;1-0;0-1;False
+09/12/2026;2026-12;SP2;Castellon;Eibar;MS 1;4-1;True;2-0;True;False;False;🟢 [YÜKSEK GÜVEN];Fark:116.2 | ÜST:0.27 | KG:0.32 | Tempo:1.70;2-0;1-0;False
+09/12/2026;2026-12;SP1;Granada;Tenerife;MS 1;4-1;True;0-2;False;False;False;🟢 [YÜKSEK GÜVEN];Fark:160.9 | ÜST:0.45 | KG:0.57 | Tempo:2.10;0-1;1-0;False
 10/12/2026;2026-12;E1;Leicester;Sheffield Weds;KG VAR;2-1;False;;;;;🟡 [ORTA GÜVEN];Fark:9.9 | ÜST:0.28 | KG:0.60 | Tempo:2.00;;0-1;
+11/12/2026;2026-12;B1;Genk;Oud-Heverlee Leuven;MS 1;3-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:71.0 | ÜST:0.64 | KG:0.57 | Tempo:2.80;;1-0;
+11/12/2026;2026-12;D2;Hamburg;Schalke 04;MS 1;4-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:100.0 | ÜST:0.58 | KG:0.53 | Tempo:3.00;;0-1;
+11/12/2026;2026-12;D2;Bielefeld;Kaiserslautern;ÇŞ X2;0-0;False;;;;;🟡 [ORTA GÜVEN];Fark:23.0 | ÜST:0.51 | KG:0.38 | Tempo:2.60;;0-0;
+11/12/2026;2026-12;D2;Magdeburg;Nurnberg;MS 1;5-2;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:73.0 | ÜST:0.74 | KG:0.55 | Tempo:3.30;;1-0;
+11/12/2026;2026-12;E1;Bolton;Wrexham;MS 2;1-2;False;;;;;🟡 [ORTA GÜVEN];Fark:18.6 | ÜST:0.47 | KG:0.57 | Tempo:2.70;;1-2;
+11/12/2026;2026-12;F1;Auxerre;Toulouse;MS 2;1-3;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:36.8 | ÜST:0.38 | KG:0.53 | Tempo:2.80;;1-1;
+11/12/2026;2026-12;I1;Udinese;Frosinone;ÇŞ 1X;1-1;False;;;;;🔴 [RİSKLİ];Fark:11.0 | ÜST:0.45 | KG:0.47 | Tempo:3.70;;1-0;
+11/12/2026;2026-12;P1;Academico Viseu;Arouca;ÇŞ 1X;1-1;False;;;;;🟡 [ORTA GÜVEN];Fark:16.2 | ÜST:0.51 | KG:0.48 | Tempo:2.20;;0-1;
+11/12/2026;2026-12;SP2;Elche;Sevilla;MS 2;1-4;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:89.8 | ÜST:0.50 | KG:0.65 | Tempo:3.10;;0-1;
+11/12/2026;2026-12;SP1;Almeria;Albacete;MS 1;4-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:125.0 | ÜST:0.47 | KG:0.49 | Tempo:2.20;;1-1;
+11/12/2026;2026-12;Bilinmiyor;Corum;Amedspor;MS 2;1-4;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:83.9 | ÜST:0.67 | KG:0.56 | Tempo:3.90;;1-2;
