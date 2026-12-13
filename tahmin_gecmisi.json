@@ -7976,7 +7976,7 @@
     {
         "tarih": "11/12/2026",
         "ay": "2026-12",
-        "lig": "D2",
+        "lig": "D1",
         "ev": "Hamburg",
         "dep": "Schalke 04",
         "tahmin": "MS 1",
@@ -8109,7 +8109,7 @@
     {
         "tarih": "11/12/2026",
         "ay": "2026-12",
-        "lig": "SP2",
+        "lig": "SP1",
         "ev": "Elche",
         "dep": "Sevilla",
         "tahmin": "MS 2",
@@ -8128,7 +8128,7 @@
     {
         "tarih": "11/12/2026",
         "ay": "2026-12",
-        "lig": "SP1",
+        "lig": "SP2",
         "ev": "Almeria",
         "dep": "Albacete",
         "tahmin": "MS 1",
@@ -8147,7 +8147,7 @@
     {
         "tarih": "11/12/2026",
         "ay": "2026-12",
-        "lig": "Bilinmiyor",
+        "lig": "T1",
         "ev": "Corum",
         "dep": "Amedspor",
         "tahmin": "MS 2",
@@ -8280,7 +8280,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "D2",
+        "lig": "D1",
         "ev": "Paderborn",
         "dep": "Elversberg",
         "tahmin": "MS 1",
@@ -8432,7 +8432,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "E1",
+        "lig": "E0",
         "ev": "Ipswich",
         "dep": "Newcastle",
         "tahmin": "MS 2",
@@ -8622,7 +8622,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "E0",
+        "lig": "E1",
         "ev": "Sheffield United",
         "dep": "Burnley",
         "tahmin": "MS 1",
@@ -8641,7 +8641,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "E0",
+        "lig": "E1",
         "ev": "West Ham",
         "dep": "Bristol City",
         "tahmin": "MS 1",
@@ -8660,7 +8660,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "E0",
+        "lig": "E1",
         "ev": "Wolves",
         "dep": "Millwall",
         "tahmin": "MS 1",
@@ -9002,7 +9002,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "SP2",
+        "lig": "SP1",
         "ev": "Levante",
         "dep": "Alaves",
         "tahmin": "MS 2",
@@ -9040,7 +9040,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "SP2",
+        "lig": "SP1",
         "ev": "Malaga",
         "dep": "Barcelona",
         "tahmin": "MS 2",
@@ -9097,7 +9097,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "SP1",
+        "lig": "SP2",
         "ev": "Cadiz",
         "dep": "Sabadell",
         "tahmin": "MS 2",
@@ -9135,7 +9135,7 @@
     {
         "tarih": "12/12/2026",
         "ay": "2026-12",
-        "lig": "SP1",
+        "lig": "SP2",
         "ev": "Las Palmas",
         "dep": "Celta B",
         "tahmin": "MS 1",
@@ -9344,7 +9344,7 @@
     {
         "tarih": "13/12/2026",
         "ay": "2026-12",
-        "lig": "D1",
+        "lig": "D2",
         "ev": "Bochum",
         "dep": "Heidenheim",
         "tahmin": "MS 1",
@@ -9439,7 +9439,7 @@
     {
         "tarih": "13/12/2026",
         "ay": "2026-12",
-        "lig": "E1",
+        "lig": "E0",
         "ev": "Sunderland",
         "dep": "Nott'm Forest",
         "tahmin": "ÇŞ 1X",
@@ -9458,7 +9458,7 @@
     {
         "tarih": "13/12/2026",
         "ay": "2026-12",
-        "lig": "E1",
+        "lig": "E0",
         "ev": "Coventry",
         "dep": "Aston Villa",
         "tahmin": "MS 1",
@@ -9857,7 +9857,7 @@
     {
         "tarih": "13/12/2026",
         "ay": "2026-12",
-        "lig": "SP2",
+        "lig": "SP1",
         "ev": "La Coruna",
         "dep": "Ath Bilbao",
         "tahmin": "ÇŞ X2",
@@ -9933,7 +9933,7 @@
     {
         "tarih": "13/12/2026",
         "ay": "2026-12",
-        "lig": "SP1",
+        "lig": "SP2",
         "ev": "Granada",
         "dep": "Girona",
         "tahmin": "MS 1",
@@ -9971,7 +9971,7 @@
     {
         "tarih": "13/12/2026",
         "ay": "2026-12",
-        "lig": "SP1",
+        "lig": "SP2",
         "ev": "Mallorca",
         "dep": "Burgos",
         "tahmin": "MS 1",
