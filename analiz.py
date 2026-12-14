@@ -36,9 +36,9 @@ TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8576351478:AAHMUvbzKOBN81Gkgb-vtaHfqASS
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "-5187649576")
 
 BIG_TEAMS = [
-    'Real Madrid', 'Barcelona', 'Ath Madrid','Bayern Munich', 'Man City', 'Liverpool', 'Arsenal',
+    'Real Madrid', 'Barcelona', 'Bayern Munich', 'Man City', 'Liverpool', 'Arsenal',
     'Inter', 'Juventus', 'Milan', 'Napoli', 'Paris SG', 'Benfica', 'Porto', 'Sporting CP',
-    'Galatasaray', 'Fenerbahce', 'Besiktas', 'Trabzonspor', 'Ajax', 'PSV Eindhoven','Feyenoord' 'Dortmund', 'Leverkusen'
+    'Galatasaray', 'Fenerbahce', 'Besiktas', 'Trabzonspor', 'Ajax', 'PSV', 'Dortmund', 'Leverkusen'
 ]
 
 LIG_CARPANLARI = {
@@ -654,60 +654,16 @@ def akilli_iy_skor_tahmin(ms_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, d
 
 def akilli_iy2_skor_tahmin(ms_skor, iy_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, h2h_iy2_skorlar, t_str=""):
     """
-    2. yarı skorunu doğrudan MS - İY farkı olarak almak yerine, takımların
-    2. yarı gol ortalamaları, 2. yarı savunma verimlilikleri ve Poisson dağılımıyla
-    bağımsız skor puanlaması yaparak abartılı yarı skorlarını engeller.
+    2. yarı skorunu, İY + İY2 toplamının her zaman MS skoruna eşit olacağı
+    (iy_e + iy2_e == ms_e ve iy_d + iy2_d == ms_d) şekilde hesaplar;
+    böylece ilk yarı ve ikinci yarı skorları toplandığında MS skoruyla birebir uyuşur.
     """
     ms_e, ms_d = map(int, ms_skor.split('-'))
     iy_e, iy_d = map(int, iy_skor.split('-'))
 
-    ev_ic = bu_sezon_ev[bu_sezon_ev['HomeTeam'] == ev].dropna(subset=['FTHG', 'HTHG']).tail(10)
-    dep_dis = bu_sezon_dep[bu_sezon_dep['AwayTeam'] == dep].dropna(subset=['FTAG', 'HTAG']).tail(10)
-
-    ev_iy2_gol_ort = (ev_ic['FTHG'] - ev_ic['HTHG']).clip(lower=0).mean() if not ev_ic.empty else np.nan
-    dep_iy2_gol_ort = (dep_dis['FTAG'] - dep_dis['HTAG']).clip(lower=0).mean() if not dep_dis.empty else np.nan
-
-    ev_iy2_gol_ort = ev_iy2_gol_ort if not np.isnan(ev_iy2_gol_ort) else (ev_l * 0.55)
-    dep_iy2_gol_ort = dep_iy2_gol_ort if not np.isnan(dep_iy2_gol_ort) else (dep_l * 0.55)
-
-    ev_iy2_sav = ikinci_yari_savunma_verimliligi(bu_sezon_ev, ev, 'H')
-    dep_iy2_sav = ikinci_yari_savunma_verimliligi(bu_sezon_dep, dep, 'A')
-
-    iy2_ev_l = min(2.10, max(0.20, ((ev_l * 0.45) + (ev_iy2_gol_ort * 0.55)) * dep_iy2_sav))
-    iy2_dep_l = min(2.10, max(0.20, ((dep_l * 0.45) + (dep_iy2_gol_ort * 0.55)) * ev_iy2_sav))
-
-    h2h_counts = pd.Series(h2h_iy2_skorlar).value_counts().to_dict() if h2h_iy2_skorlar else {}
-    hedef_fark_e = max(0, ms_e - iy_e)
-    hedef_fark_d = max(0, ms_d - iy_d)
-
-    iy2_puanlari = {}
-    for i in range(4):
-        for j in range(4):
-            current_skor = f"{i}-{j}"
-            puan = 1.0
-
-            if current_skor in h2h_counts:
-                puan += (h2h_counts[current_skor] * 2.0)
-
-            p_poisson_iy2 = poisson.pmf(i, iy2_ev_l) * poisson.pmf(j, iy2_dep_l)
-            puan += (p_poisson_iy2 * 12.0)
-
-            uzaklik = abs(i - min(3, hedef_fark_e)) + abs(j - min(3, hedef_fark_d))
-            puan += max(0.0, 2.5 - (0.8 * uzaklik))
-
-            if "MS 1" in t_str and (iy_e + i) > (iy_d + j):
-                puan *= 1.15
-            elif "MS 2" in t_str and (iy_d + j) > (iy_e + i):
-                puan *= 1.15
-            elif "2.5 ALT" in t_str and (iy_e + iy_d + i + j) >= 3:
-                puan *= 0.45
-
-            if (i + j) >= 4:
-                puan *= 0.35
-
-            iy2_puanlari[current_skor] = puan
-
-    return max(iy2_puanlari, key=iy2_puanlari.get)
+    iy2_e = max(0, ms_e - iy_e)
+    iy2_d = max(0, ms_d - iy_d)
+    return f"{iy2_e}-{iy2_d}"
 
 
 def telegram_gonder(mesaj, session=None):
