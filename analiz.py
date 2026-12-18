@@ -141,6 +141,16 @@ def altmis_gol_olasilik(ev_l, dep_l):
     return max(0.0, 1.0 - p_5_ve_alt)
 
 
+def gol_araligi_belirle(beklenen_gol):
+    if beklenen_gol < 1.5:
+        return "0-1 Gol"
+    if beklenen_gol < 3.5:
+        return "2-3 Gol"
+    if beklenen_gol < 5.5:
+        return "4-5 Gol"
+    return "6+ Gol"
+
+
 def dinamik_big_team_bonus(takim, seri):
     if takim not in BIG_TEAMS:
         return 0
@@ -855,6 +865,8 @@ for row in bugun_maclari:
         gol6_havuzu.append((gol6_prob, f"💣 {ev}-{dep} | 6+ GOL (%{round(gol6_prob * 100, 1)})"))
 
     lam_toplam = ev_l + dep_l
+    beklenen_gol = round(float(lam_toplam), 2)
+    gol_araligi = gol_araligi_belirle(beklenen_gol)
     p_alt_25 = sum(poisson.pmf(i, lam_toplam) for i in range(3))
     ust25_prob = max(0.0, 1.0 - p_alt_25)
 
@@ -891,6 +903,8 @@ for row in bugun_maclari:
         iyms_havuzu.append((top_iyms.iloc[0], f"🕒 {ev}-{dep} | {top_iyms.index[0]}"))
 
     h_skor, h_prob = akilli_skor_tahmin(ev_l, dep_l, t_str, skor_l, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=diff)
+    skor_e, skor_d = map(int, h_skor.split('-'))
+    skor_toplam_gol = skor_e + skor_d
     iy_skor = akilli_iy_skor_tahmin(h_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, iy_skor_l)
     iy2_skor = akilli_iy2_skor_tahmin(
         h_skor, iy_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, iy2_skor_l, t_str=t_str
@@ -905,6 +919,9 @@ for row in bugun_maclari:
         "ev": ev,
         "dep": dep,
         "tahmin": t_str,
+        "beklenen_gol": beklenen_gol,
+        "skor_toplam_gol": skor_toplam_gol,
+        "gol_araligi": gol_araligi,
         "skor_tahmini": h_skor,
         "iy_skor_tahmini": iy_skor,
         "iy2_skor_tahmini": iy2_skor,
@@ -933,6 +950,7 @@ for row in bugun_maclari:
         f"⏰ {ham_saat} | [{lig_kodu}] {ev} - {dep}\n"
         f"🛡️ GÜVEN: {guven_etiketi}\n"
         f"🎯 TAHMİN: {t_str}\n"
+        f"⚽ TAHMİNİ GOL SAYISI: {beklenen_gol:.1f} (Skor: {skor_toplam_gol} | {gol_araligi})\n"
         f"📶 SİNYALLER: {sinyal_ozeti}\n"
         f"🎲 SKOR TAHMİNİ: {h_skor} (%{h_prob})\n"
         f"⏱️ İLK YARI SKORU: {iy_skor}\n"
