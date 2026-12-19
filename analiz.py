@@ -35,6 +35,10 @@ bugun_ay_str = simdi_tsi.strftime('%Y-%m')
 TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8576351478:AAHMUvbzKOBN81Gkgb-vtaHfqASSpudyMGU")
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "-5187649576")
 
+# İsteğe bağlı manuel maç listesi (TSİ saatine göre):
+# Örn: [{"HomeTeam": "Arsenal", "AwayTeam": "Chelsea", "Time": "18:00", "Div": "E0"}]
+MANUEL_MACLAR = []
+
 BIG_TEAMS = [
     'Real Madrid', 'Barcelona', 'Bayern Munich', 'Man City', 'Liverpool', 'Arsenal',
     'Inter', 'Juventus', 'Milan', 'Napoli', 'Paris SG', 'Benfica', 'Porto', 'Sporting CP',
@@ -64,6 +68,14 @@ def gecerli_lig_mi(deger):
         return False
     s = str(deger).strip()
     return bool(s) and s.lower() not in ['nan', 'none', 'null', 'nat', 'bilinmiyor']
+
+
+def saat_anahtari(saat_str):
+    try:
+        dt = datetime.strptime(str(saat_str).strip(), "%H:%M")
+        return (0, dt.hour * 60 + dt.minute)
+    except Exception:
+        return (1, 9999)
 
 
 def takim_son_ligi_bul(db, takim, referans_tarih=None):
@@ -663,11 +675,6 @@ def akilli_iy_skor_tahmin(ms_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, d
 
 
 def akilli_iy2_skor_tahmin(ms_skor, iy_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, h2h_iy2_skorlar, t_str=""):
-    """
-    2. yarı skorunu, İY + İY2 toplamının her zaman MS skoruna eşit olacağı
-    (iy_e + iy2_e == ms_e ve iy_d + iy2_d == ms_d) şekilde hesaplar;
-    böylece ilk yarı ve ikinci yarı skorları toplandığında MS skoruyla birebir uyuşur.
-    """
     ms_e, ms_d = map(int, ms_skor.split('-'))
     iy_e, iy_d = map(int, iy_skor.split('-'))
 
@@ -736,29 +743,36 @@ db = db.sort_values('Date').reset_index(drop=True)
 db['HomeTeam'] = db['HomeTeam'].astype(str).str.strip()
 db['AwayTeam'] = db['AwayTeam'].astype(str).str.strip()
 
-try:
-    r_fixtures = http_session.get("https://www.football-data.co.uk/fixtures.csv", timeout=10, verify=False).text
-    bugun_maclari_df = pd.read_csv(StringIO(r_fixtures))
-    bugun_maclari = bugun_maclari_df[
-        (bugun_maclari_df['Date'] == bugun) |
-        (bugun_maclari_df['Date'] == bugun[:-4] + bugun[-2:])
-    ].to_dict('records')
-except Exception:
-    bugun_maclari = []
+if MANUEL_MACLAR:
+    bugun_maclari = MANUEL_MACLAR
+else:
+    try:
+        r_fixtures = http_session.get("https://www.football-data.co.uk/fixtures.csv", timeout=10, verify=False).text
+        bugun_maclari_df = pd.read_csv(StringIO(r_fixtures))
+        bugun_maclari = bugun_maclari_df[
+            (bugun_maclari_df['Date'] == bugun) |
+            (bugun_maclari_df['Date'] == bugun[:-4] + bugun[-2:])
+        ].to_dict('records')
+    except Exception:
+        bugun_maclari = []
 
 kod_map, ters_map = {'H': '1', 'D': 'X', 'A': '2'}, {'1': '2', 'X': 'X', '2': '1'}
-analizler_listesi, kasa_havuzu, gol6_havuzu, iyms_havuzu, ust25_havuzu = [], [], [], [], []
+mac_kayitlari = []
+kasa_havuzu, gol6_havuzu, iyms_havuzu, ust25_havuzu = [], [], [], []
 bugun_log_listesi = []
 
 for row in bugun_maclari:
     ev, dep = str(row['HomeTeam']).strip(), str(row['AwayTeam']).strip()
     ham_saat_str = str(row['Time']).strip() if 'Time' in row else "00:00"
-    try:
-        dt_obj = datetime.strptime(ham_saat_str, "%H:%M")
-        tsi_saat_obj = dt_obj + timedelta(hours=TSI_OFFSET)
-        ham_saat = tsi_saat_obj.strftime("%H:%M")
-    except Exception:
+    if MANUEL_MACLAR:
         ham_saat = ham_saat_str
+    else:
+        try:
+            dt_obj = datetime.strptime(ham_saat_str, "%H:%M")
+            tsi_saat_obj = dt_obj + timedelta(hours=TSI_OFFSET)
+            ham_saat = tsi_saat_obj.strftime("%H:%M")
+        except Exception:
+            ham_saat = ham_saat_str
 
     gecmis = db[((db['HomeTeam'] == ev) & (db['AwayTeam'] == dep)) | ((db['HomeTeam'] == dep) & (db['AwayTeam'] == ev))]
 
@@ -865,8 +879,6 @@ for row in bugun_maclari:
         gol6_havuzu.append((gol6_prob, f"💣 {ev}-{dep} | 6+ GOL (%{round(gol6_prob * 100, 1)})"))
 
     lam_toplam = ev_l + dep_l
-    beklenen_gol = round(float(lam_toplam), 2)
-    gol_araligi = gol_araligi_belirle(beklenen_gol)
     p_alt_25 = sum(poisson.pmf(i, lam_toplam) for i in range(3))
     ust25_prob = max(0.0, 1.0 - p_alt_25)
 
@@ -905,36 +917,17 @@ for row in bugun_maclari:
     h_skor, h_prob = akilli_skor_tahmin(ev_l, dep_l, t_str, skor_l, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=diff)
     skor_e, skor_d = map(int, h_skor.split('-'))
     skor_toplam_gol = skor_e + skor_d
+
+    # Tahmini gol sayısını seçilen skor tahmini ile uyumlu hale getir
+    beklenen_gol = round(float((lam_toplam * 0.5) + (skor_toplam_gol * 0.5)), 2)
+    gol_araligi = gol_araligi_belirle(beklenen_gol)
+
     iy_skor = akilli_iy_skor_tahmin(h_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, iy_skor_l)
     iy2_skor = akilli_iy2_skor_tahmin(
         h_skor, iy_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, iy2_skor_l, t_str=t_str
     )
 
     kasa_havuzu.append((abs_diff, f"💎 {ev}-{dep} | {t_str} {guven_etiketi}"))
-
-    bugun_log_listesi.append({
-        "tarih": bugun,
-        "ay": bugun_ay_str,
-        "lig": lig_kodu,
-        "ev": ev,
-        "dep": dep,
-        "tahmin": t_str,
-        "beklenen_gol": beklenen_gol,
-        "skor_toplam_gol": skor_toplam_gol,
-        "gol_araligi": gol_araligi,
-        "skor_tahmini": h_skor,
-        "iy_skor_tahmini": iy_skor,
-        "iy2_skor_tahmini": iy2_skor,
-        "guven_etiketi": guven_etiketi,
-        "sinyal_ozeti": sinyal_ozeti,
-        "sonuc_kontrol_edildi": False,
-        "gercek_skor": None,
-        "gercek_iy_skor": None,
-        "tuttu": None,
-        "skor_tuttu": None,
-        "bir_gol_farkli_skor": None,
-        "iy_skor_tuttu": None
-    })
 
     ev_gol_ort_val = ev_ev_mac['FTHG'].mean() if not ev_ev_mac.empty else 0.0
     dep_gol_ort_val = dep_dep_mac['FTAG'].mean() if not dep_dep_mac.empty else 0.0
@@ -963,7 +956,50 @@ for row in bugun_maclari:
         f"🚩 KORNER ORT: E({ev_korner_ort:.1f}) D({dep_korner_ort:.1f})\n"
         f"📈 FORM: E({ev_seri}) D({dep_seri})\n───────────────"
     )
-    analizler_listesi.append(rapor)
+
+    log_kaydi = {
+        "tarih": bugun,
+        "ay": bugun_ay_str,
+        "saat": ham_saat,
+        "lig": lig_kodu,
+        "ev": ev,
+        "dep": dep,
+        "tahmin": t_str,
+        "beklenen_gol": beklenen_gol,
+        "skor_toplam_gol": skor_toplam_gol,
+        "gol_araligi": gol_araligi,
+        "skor_tahmini": h_skor,
+        "iy_skor_tahmini": iy_skor,
+        "iy2_skor_tahmini": iy2_skor,
+        "guven_etiketi": guven_etiketi,
+        "sinyal_ozeti": sinyal_ozeti,
+        "sonuc_kontrol_edildi": False,
+        "gercek_skor": None,
+        "gercek_iy_skor": None,
+        "tuttu": None,
+        "skor_tuttu": None,
+        "bir_gol_farkli_skor": None,
+        "iy_skor_tuttu": None
+    }
+
+    mac_kayitlari.append({
+        "saat_sira": saat_anahtari(ham_saat),
+        "saat": ham_saat,
+        "lig": lig_kodu,
+        "ev": ev,
+        "dep": dep,
+        "tahmin": t_str,
+        "skor": h_skor,
+        "beklenen_gol": beklenen_gol,
+        "gol_araligi": gol_araligi,
+        "rapor": rapor,
+        "log": log_kaydi,
+    })
+
+# Maçları saate göre sırala
+mac_kayitlari.sort(key=lambda x: x["saat_sira"])
+analizler_listesi = [m["rapor"] for m in mac_kayitlari]
+bugun_log_listesi = [m["log"] for m in mac_kayitlari]
 
 if bugun_log_listesi:
     tahminleri_kaydet(bugun_log_listesi)
@@ -982,6 +1018,11 @@ iy_skor_basari_metni = ilk_yari_skoru_basari_analizi()
 aylik_lig_analiz_metni = aylik_lig_basari_analizi()
 tahmin_turu_analiz_metni = tahmin_turu_basari_analizi()
 
+saat_sirali_liste = "\n".join([
+    f"⏰ {m['saat']} | [{m['lig']}] {m['ev']} - {m['dep']} → {m['tahmin']} ({m['skor']} | {m['beklenen_gol']:.1f} gol)"
+    for m in mac_kayitlari
+]) if mac_kayitlari else "Uygun maç yok"
+
 header = f"🏟️ {bugun} BERO TUTARLI ANALİZ\n━━━━━━━━━━━━━━━\n"
 header += f"{gecmis_basari_ozeti}\n"
 header += f"{skor_basari_metni}\n"
@@ -989,6 +1030,7 @@ header += f"{iy_skor_basari_metni}\n\n"
 header += f"{aylik_lig_analiz_metni}\n\n"
 header += f"{tahmin_turu_analiz_metni}\n\n"
 header += f"{banko_kupon_metni}\n\n"
+header += "🕒 SAATE GÖRE MAÇ LİSTESİ:\n" + saat_sirali_liste + "\n\n"
 header += "⭐ KASA KUPONU (TOP 3):\n" + "\n".join([x[1] for x in kasa_havuzu[:3]]) + "\n\n"
 header += "⚽ 2.5 ÜST KUPONU (EN İYİ 5):\n" + ("\n".join([x[1] for x in ust25_havuzu[:5]]) if ust25_havuzu else "Uygun maç yok") + "\n\n"
 header += "💣 6 GOL BOMBA:\n" + ("\n".join([x[1] for x in gol6_havuzu[:5]]) if gol6_havuzu else "Uygun maç yok") + "\n\n"
