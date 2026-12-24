@@ -12862,13 +12862,13 @@
         "iy2_skor_tahmini": "3-1",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:117.6 | ÜST:0.56 | KG:0.56 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "gercek_iy_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null,
-        "bir_gol_farkli_skor": null,
-        "iy_skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-2",
+        "gercek_iy_skor": "1-0",
+        "tuttu": true,
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true,
+        "iy_skor_tuttu": true
     },
     {
         "tarih": "22/12/2026",
@@ -12886,12 +12886,12 @@
         "iy2_skor_tahmini": "1-0",
         "guven_etiketi": "🟢 [YÜKSEK GÜVEN]",
         "sinyal_ozeti": "Fark:192.9 | ÜST:0.52 | KG:0.43 | Tempo:2.90",
-        "sonuc_kontrol_edildi": false,
-        "gercek_skor": null,
-        "gercek_iy_skor": null,
-        "tuttu": null,
-        "skor_tuttu": null,
-        "bir_gol_farkli_skor": null,
-        "iy_skor_tuttu": null
+        "sonuc_kontrol_edildi": true,
+        "gercek_skor": "3-1",
+        "gercek_iy_skor": "0-1",
+        "tuttu": true,
+        "skor_tuttu": false,
+        "bir_gol_farkli_skor": true,
+        "iy_skor_tuttu": false
     }
 ]
