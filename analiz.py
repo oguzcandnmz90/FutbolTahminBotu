@@ -62,6 +62,29 @@ LIG_GOL_ESIKLERI = {
     'N1': (0.58, 0.42),
 }
 
+ZAYIF_LIGLER = {"SP2", "I1", "B1", "F1"}
+
+LIG_CARPANLARI.update({
+    "SP2": 0.96,
+    "I1": 0.94,
+    "B1": 0.92,
+    "F1": 0.90,
+})
+
+LIG_DIFF_ESIKLERI = {
+    "SP2": (20.0, 42.0),
+    "I1": (20.0, 42.0),
+    "B1": (22.0, 45.0),
+    "F1": (22.0, 45.0),
+}
+
+LIG_GOL_ESIKLERI.update({
+    "SP2": (0.62, 0.40),
+    "I1": (0.63, 0.40),
+    "B1": (0.62, 0.41),
+    "F1": (0.62, 0.41),
+})
+
 # --- YARDIMCI FONKSİYONLAR ---
 def gecerli_lig_mi(deger):
     if deger is None or pd.isna(deger):
@@ -565,22 +588,29 @@ def banko_kupon_olustur(kasa_havuzu):
 
 
 # --- SKOR MOTORLARI ---
-def akilli_skor_tahmin(ev_l, dep_l, t_str, h2h_skorlar, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=0.0):
+def akilli_skor_tahmin(ev_l, dep_l, t_str, h2h_skorlar, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=0.0, hedef_toplam_gol=None):
     ev_at_ort = bu_sezon_ev[bu_sezon_ev['HomeTeam'] == ev]['FTHG'].tail(5).mean()
     dep_at_ort = bu_sezon_dep[bu_sezon_dep['AwayTeam'] == dep]['FTAG'].tail(5).mean()
 
-    ev_at_ort = round(ev_at_ort) if not np.isnan(ev_at_ort) else round(ev_l)
-    dep_at_ort = round(dep_at_ort) if not np.isnan(dep_at_ort) else round(dep_l)
+    ev_l_eff = max(0.35, float(ev_l))
+    dep_l_eff = max(0.35, float(dep_l))
+
+    ev_at_ort = ev_at_ort if not np.isnan(ev_at_ort) else ev_l_eff
+    dep_at_ort = dep_at_ort if not np.isnan(dep_at_ort) else dep_l_eff
+
+    ev_hedef = (ev_l_eff * 0.65) + (ev_at_ort * 0.35)
+    dep_hedef = (dep_l_eff * 0.65) + (dep_at_ort * 0.35)
 
     abs_diff = abs(diff)
     if abs_diff >= 35:
-        beklenen_fark = min(3.0, 1.0 + (abs_diff / 45.0))
+        beklenen_fark = min(2.5, 0.8 + (abs_diff / 55.0))
         if diff > 0:
-            ev_at_ort = max(ev_at_ort, round(dep_at_ort + beklenen_fark))
+            ev_hedef = max(ev_hedef, dep_hedef + beklenen_fark)
         else:
-            dep_at_ort = max(dep_at_ort, round(ev_at_ort + beklenen_fark))
+            dep_hedef = max(dep_hedef, ev_hedef + beklenen_fark)
 
     h2h_counts = pd.Series(h2h_skorlar).value_counts().to_dict() if h2h_skorlar else {}
+    h2h_toplam = sum(h2h_counts.values()) if h2h_counts else 0
     skor_puanlari = {}
 
     for i in range(6):
@@ -605,31 +635,35 @@ def akilli_skor_tahmin(ev_l, dep_l, t_str, h2h_skorlar, bu_sezon_ev, bu_sezon_de
             if "ÇŞ X2" in t_str and j < i:
                 continue
 
-            puan = 1.0
-            if current_skor in h2h_counts:
-                puan += (h2h_counts[current_skor] * 2.5)
+            p_poisson = poisson.pmf(i, ev_l_eff) * poisson.pmf(j, dep_l_eff)
+            puan = (p_poisson * 100.0) + 0.5
 
-            gol_fark_ev = abs(i - ev_at_ort)
-            gol_fark_dep = abs(j - dep_at_ort)
-            puan += max(0, 12.0 - (3.0 * (gol_fark_ev + gol_fark_dep)))
+            if h2h_toplam > 0 and current_skor in h2h_counts:
+                h2h_oran = h2h_counts[current_skor] / h2h_toplam
+                puan += h2h_oran * 10.0
+
+            gol_fark_ev = abs(i - ev_hedef)
+            gol_fark_dep = abs(j - dep_hedef)
+            puan += max(0.0, 5.0 - (1.8 * (gol_fark_ev + gol_fark_dep)))
+
+            if hedef_toplam_gol is not None:
+                toplam_fark = abs((i + j) - hedef_toplam_gol)
+                puan += max(0.0, 3.0 - (1.2 * toplam_fark))
 
             if abs_diff >= 35 and ((diff > 0 and i > j) or (diff < 0 and j > i)):
-                puan *= (1.0 + min(0.5, (abs_diff - 35) / 100.0))
-
-            p_poisson = poisson.pmf(i, max(0.5, ev_l)) * poisson.pmf(j, max(0.5, dep_l))
-            puan += (p_poisson * 5.0)
+                puan *= (1.0 + min(0.30, (abs_diff - 35) / 150.0))
 
             if ("2.5 ÜST" in t_str or "KG VAR" in t_str) and (i + j) < 3:
-                puan *= 0.1
+                puan *= 0.35
 
             skor_puanlari[current_skor] = puan
 
     if not skor_puanlari:
-        return f"{max(2, ev_at_ort)}-{max(1, dep_at_ort)}", 65.0
+        return f"{max(1, round(ev_hedef))}-{max(0, round(dep_hedef))}", 50.0
 
     best_skor = max(skor_puanlari, key=skor_puanlari.get)
     toplam_puan = sum(skor_puanlari.values())
-    guven_yuzdesi = round(min(max((skor_puanlari[best_skor] / toplam_puan) * 100, 35.0), 89.0), 1)
+    guven_yuzdesi = round(min(max((skor_puanlari[best_skor] / toplam_puan) * 100, 25.0), 85.0), 1)
     return best_skor, guven_yuzdesi
 
 
@@ -851,6 +885,29 @@ for row in bugun_maclari:
         t_str = "MS 1" if diff > 0 else "MS 2"
 
     guven_etiketi = guven_seviyesi_belirle(abs_diff, final_ust_skor, final_kg_skor)
+
+    alt_diff_esik, ust_diff_esik = LIG_DIFF_ESIKLERI.get(lig_kodu, (15.0, 35.0))
+    kasa_puani = abs_diff
+
+    if lig_kodu in ZAYIF_LIGLER:
+        if abs_diff < alt_diff_esik:
+            if final_ust_skor >= ust_kg_esik:
+                t_str = "2.5 ÜST"
+            elif final_kg_skor >= ust_kg_esik:
+                t_str = "KG VAR"
+            else:
+                t_str = "ÇŞ 1X" if diff >= 0 else "ÇŞ X2"
+        elif t_str == "MS 2" and not (diff <= -ust_diff_esik and dep_sav < 0.75):
+            t_str = "ÇŞ X2"
+        elif t_str == "MS 1" and not (diff >= ust_diff_esik and ev_sav < 0.75):
+            t_str = "ÇŞ 1X"
+
+        kasa_puani = abs_diff * 0.75
+        if t_str in {"MS 1", "MS 2"}:
+            guven_etiketi = "🟡 [ORTA GÜVEN]" if abs_diff >= ust_diff_esik else "🔴 [RİSKLİ]"
+        elif "ÇŞ" in t_str and guven_etiketi == "🟢 [YÜKSEK GÜVEN]":
+            guven_etiketi = "🟡 [ORTA GÜVEN]"
+
     sinyal_ozeti = f"Fark:{abs_diff:.1f} | ÜST:{final_ust_skor:.2f} | KG:{final_kg_skor:.2f} | Tempo:{mac_tempo:.2f}"
 
     lig_ort = lig_ortalamasi_hesapla(db, lig_kodu)
@@ -914,11 +971,12 @@ for row in bugun_maclari:
         top_iyms = pd.Series(iyms_l).value_counts()
         iyms_havuzu.append((top_iyms.iloc[0], f"🕒 {ev}-{dep} | {top_iyms.index[0]}"))
 
-    h_skor, h_prob = akilli_skor_tahmin(ev_l, dep_l, t_str, skor_l, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=diff)
+    h_skor, h_prob = akilli_skor_tahmin(
+        ev_l, dep_l, t_str, skor_l, bu_sezon_ev, bu_sezon_dep, ev, dep, diff=diff, hedef_toplam_gol=lam_toplam
+    )
     skor_e, skor_d = map(int, h_skor.split('-'))
     skor_toplam_gol = skor_e + skor_d
 
-    # Tahmini gol sayısını seçilen skor tahmini ile uyumlu hale getir
     beklenen_gol = round(float((lam_toplam * 0.5) + (skor_toplam_gol * 0.5)), 2)
     gol_araligi = gol_araligi_belirle(beklenen_gol)
 
@@ -927,7 +985,7 @@ for row in bugun_maclari:
         h_skor, iy_skor, ev_l, dep_l, bu_sezon_ev, bu_sezon_dep, ev, dep, iy2_skor_l, t_str=t_str
     )
 
-    kasa_havuzu.append((abs_diff, f"💎 {ev}-{dep} | {t_str} {guven_etiketi}"))
+    kasa_havuzu.append((kasa_puani, f"💎 {ev}-{dep} | {t_str} {guven_etiketi}"))
 
     ev_gol_ort_val = ev_ev_mac['FTHG'].mean() if not ev_ev_mac.empty else 0.0
     dep_gol_ort_val = dep_dep_mac['FTAG'].mean() if not dep_dep_mac.empty else 0.0
