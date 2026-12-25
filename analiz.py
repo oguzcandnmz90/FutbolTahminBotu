@@ -35,6 +35,9 @@ bugun_ay_str = simdi_tsi.strftime('%Y-%m')
 TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8576351478:AAHMUvbzKOBN81Gkgb-vtaHfqASSpudyMGU")
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "-5187649576")
 
+GOL6_MIN_OLASILIK = 0.22
+GOL6_MAX_ADET = 10
+
 # İsteğe bağlı manuel maç listesi (TSİ saatine göre):
 # Örn: [{"HomeTeam": "Arsenal", "AwayTeam": "Chelsea", "Time": "18:00", "Div": "E0"}]
 MANUEL_MACLAR = []
@@ -169,11 +172,12 @@ def lig_ortalamasi_hesapla(df, lig_kodu):
 
 
 def altmis_gol_olasilik(ev_l, dep_l):
-    lam = ev_l + dep_l
+    lam = min(float(ev_l) + float(dep_l), 6.5)
     if lam <= 0:
         return 0.0
     p_5_ve_alt = sum(poisson.pmf(i, lam) for i in range(6))
-    return max(0.0, 1.0 - p_5_ve_alt)
+    prob = max(0.0, 1.0 - p_5_ve_alt)
+    return min(prob, 0.45)
 
 
 def gol_araligi_belirle(beklenen_gol):
@@ -931,11 +935,14 @@ for row in bugun_maclari:
             dep_l *= fark_carpani
             ev_l /= fark_carpani
 
+    ev_l = min(max(0.4, ev_l), 3.2)
+    dep_l = min(max(0.4, dep_l), 2.8)
+    lam_toplam = ev_l + dep_l
+
     gol6_prob = altmis_gol_olasilik(ev_l, dep_l)
-    if gol6_prob >= 0.18:
+    if gol6_prob >= GOL6_MIN_OLASILIK and lam_toplam >= 3.4:
         gol6_havuzu.append((gol6_prob, f"💣 {ev}-{dep} | 6+ GOL (%{round(gol6_prob * 100, 1)})"))
 
-    lam_toplam = ev_l + dep_l
     p_alt_25 = sum(poisson.pmf(i, lam_toplam) for i in range(3))
     ust25_prob = max(0.0, 1.0 - p_alt_25)
 
@@ -1081,6 +1088,8 @@ saat_sirali_liste = "\n".join([
     for m in mac_kayitlari
 ]) if mac_kayitlari else "Uygun maç yok"
 
+gol6_secilen = gol6_havuzu[:GOL6_MAX_ADET]
+
 header = f"🏟️ {bugun} BERO TUTARLI ANALİZ\n━━━━━━━━━━━━━━━\n"
 header += f"{gecmis_basari_ozeti}\n"
 header += f"{skor_basari_metni}\n"
@@ -1091,7 +1100,7 @@ header += f"{banko_kupon_metni}\n\n"
 header += "🕒 SAATE GÖRE MAÇ LİSTESİ:\n" + saat_sirali_liste + "\n\n"
 header += "⭐ KASA KUPONU (TOP 3):\n" + "\n".join([x[1] for x in kasa_havuzu[:3]]) + "\n\n"
 header += "⚽ 2.5 ÜST KUPONU (EN İYİ 5):\n" + ("\n".join([x[1] for x in ust25_havuzu[:5]]) if ust25_havuzu else "Uygun maç yok") + "\n\n"
-header += "💣 6 GOL BOMBA:\n" + ("\n".join([x[1] for x in gol6_havuzu[:5]]) if gol6_havuzu else "Uygun maç yok") + "\n\n"
+header += f"💣 6 GOL BOMBA (MAX {GOL6_MAX_ADET}):\n" + ("\n".join([x[1] for x in gol6_secilen]) if gol6_secilen else "Uygun maç yok") + "\n\n"
 header += "🕒 İY/MS KUPONU (TOP 3):\n" + ("\n".join([x[1] for x in iyms_havuzu[:3]]) if iyms_havuzu else "Veri yetersiz")
 
 telegram_gonder(header, session=http_session)
