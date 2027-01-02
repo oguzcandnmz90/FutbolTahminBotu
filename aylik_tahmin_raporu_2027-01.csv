@@ -819,3 +819,33 @@
 01/01/2027;2027-01;E1;Wrexham;Bolton;MS 1;3-2;False;;;;;🟡 [ORTA GÜVEN];Fark:32.6 | ÜST:0.34 | KG:0.38 | Tempo:2.70;;0-1;;3-1;5.03;5.0;4-5 Gol;18:00
 01/01/2027;2027-01;E0;Burnley;Sheffield United;ÇŞ 1X;3-2;False;;;;;🟡 [ORTA GÜVEN];Fark:22.4 | ÜST:0.57 | KG:0.55 | Tempo:2.90;;1-0;;2-2;5.27;5.0;4-5 Gol;20:30
 01/01/2027;2027-01;E1;Leeds;Everton;MS 1;3-0;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:110.0 | ÜST:0.46 | KG:0.47 | Tempo:2.50;;1-0;;2-0;3.47;3.0;2-3 Gol;23:00
+02/01/2027;2027-01;I1;Cagliari;Genoa;ÇŞ X2;1-1;False;;;;;🟡 [ORTA GÜVEN];Fark:16.5 | ÜST:0.49 | KG:0.47 | Tempo:2.30;;0-0;;1-1;2.21;2.0;2-3 Gol;14:30
+02/01/2027;2027-01;E0;Brighton;Man United;MS 1;3-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:166.9 | ÜST:0.62 | KG:0.46 | Tempo:2.90;;1-0;;2-1;4.0;4.0;4-5 Gol;15:30
+02/01/2027;2027-01;SC0;Dundee;Dundee United;ÇŞ X2;2-2;False;;;;;🟡 [ORTA GÜVEN];Fark:14.2 | ÜST:0.60 | KG:0.56 | Tempo:2.50;;0-1;;2-1;4.54;4.0;4-5 Gol;15:30
+02/01/2027;2027-01;SP1;Vallecano;Ath Madrid;MS 2;1-3;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:40.6 | ÜST:0.58 | KG:0.48 | Tempo:3.70;;0-2;;1-1;4.21;4.0;4-5 Gol;16:00
+02/01/2027;2027-01;SP2;Eibar;Sociedad B;MS 1;3-1;False;;;;;🟡 [ORTA GÜVEN];Fark:97.5 | ÜST:0.62 | KG:0.63 | Tempo:2.30;;1-0;;2-1;4.11;4.0;4-5 Gol;16:00
+02/01/2027;2027-01;I1;Fiorentina;Lazio;ÇŞ X2;1-3;False;;;;;🟡 [ORTA GÜVEN];Fark:125.7 | ÜST:0.77 | KG:0.71 | Tempo:3.40;;0-1;;1-2;4.14;4.0;4-5 Gol;17:00
+02/01/2027;2027-01;I1;Torino;Venezia;ÇŞ 1X;3-1;False;;;;;🟡 [ORTA GÜVEN];Fark:51.7 | ÜST:0.44 | KG:0.62 | Tempo:2.50;;1-1;;2-0;4.09;4.0;4-5 Gol;17:00
+02/01/2027;2027-01;E0;Arsenal;Ipswich;MS 1;4-0;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:200.3 | ÜST:0.61 | KG:0.34 | Tempo:3.10;;2-0;;2-0;4.12;4.0;4-5 Gol;18:00
+02/01/2027;2027-01;E0;Brentford;Crystal Palace;ÇŞ 1X;3-2;False;;;;;🟡 [ORTA GÜVEN];Fark:20.2 | ÜST:0.48 | KG:0.65 | Tempo:3.00;;1-0;;2-2;5.01;5.0;4-5 Gol;18:00
+02/01/2027;2027-01;E0;Liverpool;Coventry;MS 1;3-0;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:107.1 | ÜST:0.62 | KG:0.52 | Tempo:3.50;;3-0;;0-0;3.42;3.0;2-3 Gol;18:00
+02/01/2027;2027-01;E0;Nott'm Forest;Fulham;MS 1;3-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:73.7 | ÜST:0.57 | KG:0.53 | Tempo:2.90;;1-0;;2-1;3.74;4.0;4-5 Gol;18:00
+02/01/2027;2027-01;E1;Sunderland;Hull;ÇŞ X2;1-1;False;;;;;🟡 [ORTA GÜVEN];Fark:30.0 | ÜST:0.31 | KG:0.39 | Tempo:2.70;;0-0;;1-1;2.57;2.0;2-3 Gol;18:00
+02/01/2027;2027-01;SC0;Falkirk;Hibernian;ÇŞ X2;1-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:25.6 | ÜST:0.73 | KG:0.70 | Tempo:2.10;;1-0;;0-1;2.64;2.0;2-3 Gol;18:00
+02/01/2027;2027-01;SC0;Hearts;Kilmarnock;MS 1;3-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:90.5 | ÜST:0.55 | KG:0.54 | Tempo:2.80;;1-0;;2-1;4.33;4.0;4-5 Gol;18:00
+02/01/2027;2027-01;SC0;Motherwell;St Johnstone;MS 1;3-2;False;;;;;🟡 [ORTA GÜVEN];Fark:32.9 | ÜST:0.55 | KG:0.63 | Tempo:3.00;;1-1;;2-1;4.96;5.0;4-5 Gol;18:00
+02/01/2027;2027-01;SP2;Levante;Valencia;MS 2;1-3;False;;;;;🟡 [ORTA GÜVEN];Fark:65.0 | ÜST:0.51 | KG:0.56 | Tempo:2.80;;1-1;;0-2;4.36;4.0;4-5 Gol;18:15
+02/01/2027;2027-01;SP1;Girona;Sabadell;MS 1;3-0;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:88.6 | ÜST:0.47 | KG:0.52 | Tempo:2.30;;3-0;;0-0;3.41;3.0;2-3 Gol;18:15
+02/01/2027;2027-01;F1;Brest;Marseille;MS 2;1-2;False;;;;;🟡 [ORTA GÜVEN];Fark:46.9 | ÜST:0.56 | KG:0.60 | Tempo:2.60;;0-1;;1-1;3.34;3.0;2-3 Gol;19:00
+02/01/2027;2027-01;I1;Roma;Frosinone;2.5 ÜST;3-2;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:14.1 | ÜST:0.79 | KG:0.45 | Tempo:4.70;;1-0;;2-2;5.1;5.0;4-5 Gol;20:00
+02/01/2027;2027-01;E0;Bournemouth;Aston Villa;MS 2;1-3;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:103.0 | ÜST:0.54 | KG:0.57 | Tempo:3.50;;0-1;;1-2;4.03;4.0;4-5 Gol;20:30
+02/01/2027;2027-01;SP1;Sociedad;Osasuna;ÇŞ 1X;3-2;False;;;;;🟡 [ORTA GÜVEN];Fark:32.9 | ÜST:0.51 | KG:0.54 | Tempo:3.30;;0-1;;3-1;5.27;5.0;4-5 Gol;20:30
+02/01/2027;2027-01;SP2;Valladolid;Burgos;ÇŞ 1X;4-1;False;;;;;🟡 [ORTA GÜVEN];Fark:90.7 | ÜST:0.51 | KG:0.37 | Tempo:3.10;;2-0;;2-1;4.89;5.0;4-5 Gol;20:30
+02/01/2027;2027-01;I1;Monza;Milan;ÇŞ X2;2-2;False;;;;;🔴 [RİSKLİ];Fark:13.6 | ÜST:0.55 | KG:0.55 | Tempo:2.70;;0-1;;2-1;3.94;4.0;4-5 Gol;22:45
+02/01/2027;2027-01;F1;Lorient;Auxerre;MS 1;3-1;False;;;;;🟡 [ORTA GÜVEN];Fark:54.6 | ÜST:0.31 | KG:0.52 | Tempo:1.90;;3-0;;0-1;4.29;4.0;4-5 Gol;23:00
+02/01/2027;2027-01;F1;Monaco;Nice;ÇŞ 1X;2-1;False;;;;;🟡 [ORTA GÜVEN];Fark:23.5 | ÜST:0.66 | KG:0.67 | Tempo:3.30;;1-0;;1-1;3.16;3.0;2-3 Gol;23:00
+02/01/2027;2027-01;F1;Toulouse;Angers;ÇŞ 1X;3-1;False;;;;;🟡 [ORTA GÜVEN];Fark:81.0 | ÜST:0.46 | KG:0.42 | Tempo:3.20;;1-0;;2-1;4.21;4.0;4-5 Gol;23:00
+02/01/2027;2027-01;F1;Troyes;Rennes;2.5 ÜST;3-3;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:8.4 | ÜST:0.63 | KG:0.68 | Tempo:3.70;;1-0;;2-3;6.0;6.0;6+ Gol;23:00
+02/01/2027;2027-01;SP2;Espanol;Barcelona;ÇŞ X2;1-3;False;;;;;🟡 [ORTA GÜVEN];Fark:144.6 | ÜST:0.64 | KG:0.55 | Tempo:3.20;;0-1;;1-2;3.84;4.0;4-5 Gol;23:00
+02/01/2027;2027-01;SP1;Granada;Almeria;ÇŞ X2;2-2;False;;;;;🟡 [ORTA GÜVEN];Fark:23.9 | ÜST:0.49 | KG:0.55 | Tempo:2.50;;1-0;;1-2;3.96;4.0;4-5 Gol;23:00
+02/01/2027;2027-01;P1;Sp Lisbon;Santa Clara;MS 1;2-1;False;;;;;🟢 [YÜKSEK GÜVEN];Fark:70.0 | ÜST:0.67 | KG:0.53 | Tempo:3.30;;1-0;;1-1;3.82;3.0;4-5 Gol;23:30
